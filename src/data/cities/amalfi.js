@@ -1,0 +1,316 @@
+import { IMG } from '../images'
+
+export const amalfi = {
+  slug: 'amalfi',
+  name: 'Amalfi',
+  region: 'Campania',
+  coordinates: [40.634, 14.6027],
+  heroImage: IMG.amalfi_hero,
+  tagline: 'Dramatic cliffside villages, turquoise sea coves, fragrant lemon groves, and sunset terraces.',
+  shortDescription:
+    'A jewel of Italy’s UNESCO-listed Amalfi Coast, blending a historic maritime cathedral town with glamorous Positano, hilltop Ravello gardens, emerald sea caves, and sparkling coastal ferries.',
+  categories: ['Coastal', 'Romance', 'Food', 'Nature'],
+  highlights: ['Amalfi Cathedral', 'Positano', 'Path of the Gods'],
+  bestTimeToVisit: 'May–June & September–October (warm swimming sea, fewer peak July/August jams)',
+  recommendedDays: '3–4 Days',
+  airportCode: 'NAP / QSR',
+  localTip:
+    'Whenever the weather is calm, travel between Amalfi, Positano, and Salerno by ferry instead of coastal bus—it is faster, smoother, and offers jaw-dropping sea views!',
+  historicalFacts: [
+    'In the 10th and 11th centuries, the Duchy of Amalfi was one of Italy’s four great Maritime Republics alongside Venice, Pisa, and Genoa.',
+    'Amalfi pioneered medieval maritime law (the Tabula Amalphitana) and was a famous European center for fine handmade cotton paper (Carta Bambagina).',
+    'The distinctive elongated "Sfusato Amalfitano" lemon grows on terraced cliffside pergolas and drives the region’s famous limoncello and desserts.',
+    'The entire stretch of coastline was designated a UNESCO World Heritage Site in 1997 for its extraordinary blend of nature and architecture.',
+  ],
+  whyVisit: [
+    'Cruise past pastel villages clinging vertically to limestone cliffs above sapphire water.',
+    'Climb the dramatic 62-step staircase to Amalfi’s striped Arab-Norman Cathedral.',
+    'Hike the legendary Path of the Gods (Sentiero degli Dei) high above Positano and Capri.',
+    'Savor handmade lemon pasta, fresh sea catch, and chilled limoncello under lemon-draped pergolas.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 68, food: 30, transportation: 16, attractions: 10, activities: 20, shopping: 12, total: 156 },
+    standard: { accommodation: 210, food: 68, transportation: 28, attractions: 18, activities: 65, shopping: 35, total: 424 },
+    luxury: { accommodation: 720, food: 185, transportation: 120, attractions: 35, activities: 210, shopping: 160, total: 1430 },
+  },
+  attractions: [
+    {
+      name: 'Amalfi Cathedral (Duomo di Sant’Andrea)',
+      category: 'Cathedral',
+      location: 'Piazza Duomo, Amalfi',
+      description:
+        'A dazzling 9th-century Arab-Norman cathedral crowning a grand sweeping staircase, complete with golden facade mosaics and the peaceful Cloister of Paradise.',
+      historicalFact:
+        'Its massive bronze doors were cast in Constantinople in 1066 and shipped back to Amalfi as a testament to the republic’s maritime trade reach.',
+      priceLabel: 'Est. €4 (cloister/museum)',
+      priceValue: 4,
+      duration: '45–60 min',
+      officialUrl: 'https://www.amalfi.it/',
+      image: IMG.amalfi_cathedral,
+    },
+    {
+      name: 'Positano Cliffside Village',
+      category: 'Coastal Village',
+      location: '35 min ferry west of Amalfi',
+      description:
+        'Iconic cascade of terracotta, peach, and cream villas tumbling steeply toward Spiaggia Grande beach, chic linen boutiques, and turquoise coves.',
+      historicalFact:
+        'Once a quiet fishing village, Positano was catapulted to fame in 1953 after John Steinbeck wrote his evocative travel essay declaring "Positano bites deep."',
+      priceLabel: 'Free (ferry ~€10–€14)',
+      priceValue: 12,
+      duration: 'Half day',
+      officialUrl: 'https://www.italia.it/en/campania/positano',
+      image: IMG.positano,
+    },
+    {
+      name: 'Villa Rufolo & Ravello',
+      category: 'Hilltop Garden',
+      location: 'Piazza Duomo, Ravello',
+      description:
+        'Floating 365 meters above the sea, Ravello’s Moorish-style villa gardens frame iconic umbrella pines against endless Mediterranean horizons.',
+      historicalFact:
+        'Composer Richard Wagner visited Villa Rufolo in 1880 and was so enchanted by its cliffside gardens that he used them to inspire his opera "Parsifal."',
+      priceLabel: 'Est. €8',
+      priceValue: 8,
+      duration: '2 hrs',
+      officialUrl: 'https://villarufolo.it/',
+      image: IMG.ravello,
+    },
+    {
+      name: 'Emerald Grotto (Grotta dello Smeraldo)',
+      category: 'Sea Cave',
+      location: 'Conca dei Marini',
+      description:
+        'A magical coastal limestone cavern where refracted sunlight enters underwater crevices, illuminating the water a radiant glowing emerald green.',
+      historicalFact:
+        'Forgotten for centuries, the cave was rediscovered in 1932 by a local fisherman named Luigi Buonocore.',
+      priceLabel: 'Est. €7 (rowboat)',
+      priceValue: 7,
+      duration: '30–45 min',
+      officialUrl: 'https://www.amalfi.it/',
+      image: IMG.emerald_grotto,
+    },
+    {
+      name: 'Path of the Gods (Sentiero degli Dei)',
+      category: 'Scenic Hike',
+      location: 'Bomerano (Agerola) to Nocelle (Positano)',
+      description:
+        'One of the Mediterranean’s most breathtaking ridge trails, winding past wild rosemary, stone terraces, and vertical cliffs toward Capri.',
+      historicalFact:
+        'The ancient mule path takes its poetic name from Greek mythology, as gods supposedly rushed down these heights to rescue Odysseus from the Sirens.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '3–4 hrs',
+      officialUrl: 'https://www.italia.it/en/campania',
+      image: IMG.path_gods,
+    },
+    {
+      name: 'Atrani',
+      category: 'Hidden Village',
+      location: '10-minute walk east of Amalfi',
+      description:
+        'One of Italy’s smallest municipalities—a sunlit maze of whitewashed arches, stone stairways, and a tranquil arched beach right next door to Amalfi.',
+      historicalFact:
+        'Historically, medieval nobles from the Maritime Republic of Amalfi were crowned inside Atrani’s seafront church of San Salvatore de’ Birecto.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '1–1.5 hrs',
+      officialUrl: 'https://www.amalfi.it/',
+      image: IMG.atrani,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Trattoria da Gemma',
+      location: 'Via Fra Gerardo Sasso, 11 (Amalfi)',
+      cuisine: 'Classic Coastal Campanian',
+      priceCategory: '€€€',
+      avgMealPrice: 52,
+      description:
+        'Beloved Amalfi heritage restaurant serving fresh local catch, bright lemon-zested pastas, and airy terrace dining since 1872.',
+      mustTry: 'Scialatielli ai frutti di mare',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Pizzeria Donna Stella',
+      location: 'Salita Rascica, 2 (Amalfi)',
+      cuisine: 'Wood-Fired Pizza in Lemon Grove',
+      priceCategory: '€€',
+      avgMealPrice: 22,
+      description:
+        'Tucked peacefully up a stone alley beneath a shady canopy of fragrant yellow Amalfi lemons—a magical casual lunch spot.',
+      mustTry: 'Lemon-zest Margherita & fried zucchini flowers',
+      image: IMG.pizza,
+    },
+    {
+      name: 'Pasticceria Pansa',
+      location: 'Piazza Duomo, 40 (Amalfi)',
+      cuisine: 'Historic Café & Pastry',
+      priceCategory: '€',
+      avgMealPrice: 12,
+      description:
+        'Founded in 1830 right beneath Amalfi Cathedral, celebrated for fragrant candied citrus peels, lemon delizia cakes, and terrace espresso.',
+      mustTry: 'Delizia al Limone & Sfogliatella Santa Rosa',
+      image: IMG.amalfi_limoncello,
+    },
+    {
+      name: 'Ristorante Le Arcate',
+      location: 'Piazzetta Umberto I, Atrani',
+      cuisine: 'Seafood & Local Pasta',
+      priceCategory: '€€',
+      avgMealPrice: 30,
+      description:
+        'Family-run beachside restaurant in quiet Atrani serving generous plates of fresh anchovies, clams, and pasta right by the waves.',
+      mustTry: 'Spaghetti alle vongole',
+      image: IMG.pasta,
+    },
+  ],
+  localDishes: [
+    { name: 'Scialatielli ai Frutti di Mare', desc: 'Thick handmade basil-kissed coastal pasta tossed with clams, mussels, shrimp, and cherry tomatoes.', image: IMG.pasta },
+    { name: 'Delizia al Limone', desc: 'Cloud-soft sponge dome soaked in limoncello syrup and cloaked in bright lemon custard cream.', image: IMG.amalfi_limoncello },
+    { name: 'Limoncello', desc: 'Chilled golden liqueur infused with aromatic thick-skinned Sfusato Amalfitano lemons.', image: IMG.amalfi_limoncello },
+    { name: 'Sfogliatella Santa Rosa', desc: 'Originating near Amalfi—flaky layered pastry crowned with ricotta cream and sour cherry.', image: IMG.sfogliatella },
+  ],
+  hotels: [
+    {
+      name: 'Agerola / B&B Amalfi Lemon Suites',
+      tier: 'budget',
+      category: 'Coastal Guesthouse',
+      location: 'Atrani / Pogerola / Agerola',
+      description:
+        'Value family-run guesthouses nestled slightly above the sea or in neighboring Atrani offer sweeping views at a fraction of beachfront rates.',
+      pricePerNight: 'Est. €85–€165',
+      bookingUrl: 'https://www.booking.com/searchresults.html?ss=Atrani+Amalfi+Coast',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel Fontana Amalfi',
+      tier: 'budget',
+      category: '3-Star Central Value Hotel',
+      location: 'Piazza Duomo, 7',
+      description:
+        'Charming, straightforward central hotel looking straight onto the historic fountain and Amalfi Cathedral, steps from the ferry pier.',
+      pricePerNight: 'Est. €130–€220',
+      bookingUrl: 'https://www.hotelfontana-amalfi.com/',
+      image: IMG.atrani,
+    },
+    {
+      name: 'Belmond Hotel Caruso',
+      tier: 'luxury',
+      category: '5-Star Cliffside Resort',
+      location: 'Piazza San Giovanni del Toro, 2 (Ravello)',
+      description:
+        'An 11th-century palazzo perched dramatically high above the sea, renowned worldwide for its heated infinity pool seemingly suspended in the sky.',
+      pricePerNight: 'Est. €1,100–€2,400+',
+      bookingUrl: 'https://www.belmond.com/hotels/europe/italy/amalfi-coast/belmond-hotel-caruso/',
+      image: IMG.villa_cimbrone,
+    },
+    {
+      name: 'Hotel Santa Caterina',
+      tier: 'luxury',
+      category: '5-Star Seafront Icon',
+      location: 'Via Mauro Comite, 9 (Amalfi)',
+      description:
+        'Family-run Art Nouveau villa surrounded by cascading lemon terraces with glass cliffside elevators descending to a private saltwater beach club.',
+      pricePerNight: 'Est. €900–€2,100+',
+      bookingUrl: 'https://www.hotelsantacaterina.it/en/',
+      image: IMG.hotel_luxury,
+    },
+  ],
+  transportation: [
+    { mode: 'Ferries (Travelmar / NLG)', price: 'Est. €10–€16 / hop', info: 'Fastest, most scenic way between Salerno, Amalfi, Positano, and Capri during April–October.' },
+    { mode: 'Buses (SITA Sud)', price: 'Est. €2.40–€3.00 / ride', info: 'Budget coastal bus linking Sorrento, Positano, Amalfi, Ravello, and Salerno. Expect winding cliff roads and summer queues.' },
+    { mode: 'Trains (Gateway)', price: 'Reach Salerno / Sorrento', info: 'No direct train station inside Amalfi. Take high-speed rail to Salerno (then ferry/bus) or Circumvesuviana to Sorrento.' },
+    { mode: 'Taxis & Private Transfers', price: 'Est. €60–€150+', info: 'Comfortable door-to-door service along cliffside routes; agree on the exact price beforehand.' },
+    { mode: 'Car Rental', price: 'Not recommended in peak season', info: 'Parking is scarce and expensive (€4–€7/hr), roads are narrow, and seasonal alternating license-plate rules apply.' },
+    { mode: 'Walking', price: 'Free', info: 'Amalfi’s stairways, coastal lanes, Atrani walk, and Path of the Gods are stunning on foot—wear grippy sandals/sneakers.' },
+  ],
+  activities: [
+    {
+      name: 'Amalfi Coast Boat Day Trip & Swim Coves',
+      category: 'Boat Trip',
+      duration: 'Full day',
+      description: 'Sail in a traditional wooden gozzo past Positano, sea arches, and quiet turquoise bays only reachable by sea.',
+      costLabel: 'Est. €85–€160',
+      priceValue: 115,
+      image: IMG.boat_amalfi,
+    },
+    {
+      name: 'Lemon Grove Walk & Limoncello Tasting',
+      category: 'Cultural & Food',
+      duration: '2 hrs',
+      description: 'Stroll terraced cliffside orchards in Amalfi or Minori to learn organic cultivation and taste homemade lemon cake & liqueur.',
+      costLabel: 'Est. €35–€65',
+      priceValue: 45,
+      image: IMG.amalfi_limoncello,
+    },
+    {
+      name: 'Guided Hike on the Path of the Gods',
+      category: 'Adventure',
+      duration: '3.5–4 hrs',
+      description: 'Traverse unforgettable cliffside footpaths with panoramic views sweeping across the peninsula toward Capri.',
+      costLabel: 'Free self-guided / Est. €55 guided',
+      priceValue: 0,
+      image: IMG.path_gods,
+    },
+    {
+      name: 'Handmade Paper Museum Workshop',
+      category: 'Cultural Experience',
+      duration: '1 hr',
+      description: 'Visit Amalfi’s historic 13th-century paper mill (Museo della Carta) and press your own cotton paper sheet.',
+      costLabel: 'Est. €6–€10',
+      priceValue: 8,
+      image: IMG.amalfi_cathedral,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Hand-Painted Vietri Ceramics',
+      description: 'Bright lemon-, fish-, and cobalt-patterned bowls, tiles, and platters made along the Amalfi Coast.',
+      priceRange: 'Est. €12–€120+',
+      whereToBuy: 'Amalfi main street & Vietri sul Mare',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Artisanal Amalfi Limoncello & Lemon Soap',
+      description: 'Bottled golden coastal liqueur alongside zesty handmade lemon-scented bars and kitchen towels.',
+      priceRange: 'Est. €6–€28',
+      whereToBuy: 'Local orchards & Pasticceria Pansa',
+      image: IMG.amalfi_limoncello,
+    },
+    {
+      name: 'Handmade Amalfi Cotton Paper',
+      description: 'Deckle-edged luxury stationery, journals, and calligraphy cards pressed by historic water-powered mills.',
+      priceRange: 'Est. €8–€40',
+      whereToBuy: 'Museo della Carta shop',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Custom Leather Sandals',
+      description: 'Hand-fitted Italian flat leather sandals crafted right before your eyes in Positano and Amalfi workshops.',
+      priceRange: 'Est. €65–€160',
+      whereToBuy: 'Amalfi & Positano sandal makers',
+      image: IMG.leather_goods,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Costiera SITA 24h Bus Pass',
+      type: 'Transit Pass',
+      details: 'A single UnicoCostiera 24-hour ticket (typically ~€10–€12) saves money if making 3+ coastal bus hops in a single day. Verify exact fare at shops selling tickets before boarding.',
+      verify: true,
+    },
+    {
+      title: 'Free Beach & Coastal Hiking',
+      type: 'Budget Tip',
+      details: 'While private beach clubs charge high lounger fees, designated free public beach sections ("spiaggia libera") exist in Amalfi, Atrani, and Positano—plus the Path of the Gods is completely free.',
+      verify: true,
+    },
+    {
+      title: 'Shoulder Season Savings',
+      type: 'Seasonal Offer',
+      details: 'Visiting in April, early May, or October typically brings 25–40% lower accommodation rates than peak July–August while weather remains lovely.',
+      verify: true,
+    },
+  ],
+}

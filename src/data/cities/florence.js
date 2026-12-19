@@ -1,0 +1,322 @@
+import { IMG } from '../images'
+
+export const florence = {
+  slug: 'florence',
+  name: 'Florence',
+  region: 'Tuscany',
+  coordinates: [43.7696, 11.2558],
+  heroImage: IMG.florence_hero,
+  tagline: 'The cradle of the Renaissance, wrapped in Tuscan hills and terracotta domes.',
+  shortDescription:
+    'Compact, walkable, and endlessly inspiring, Florence packs Michelangelo, Botticelli, Brunelleschi’s soaring dome, artisanal leather craft, and Tuscan comfort food into one golden riverside city.',
+  categories: ['Art & Culture', 'History', 'Food', 'Romance'],
+  highlights: ['Duomo', 'Uffizi Gallery', 'Ponte Vecchio'],
+  bestTimeToVisit: 'April–June & September–October (warm Tuscan sun, harvest energy)',
+  recommendedDays: '3–4 Days',
+  airportCode: 'FLR',
+  localTip:
+    'Reserve Uffizi Gallery, Accademia (David), and Duomo Dome climb weeks ahead—timed entry slots sell out quickly in spring and autumn.',
+  historicalFacts: [
+    'Filippo Brunelleschi designed Florence’s massive brick dome without supporting wooden scaffolding—an engineering feat that puzzled architects for decades.',
+    'Florence’s Renaissance boom was heavily patronized by the wealthy Medici banking dynasty between the 15th and 18th centuries.',
+    'The city gave birth to the modern Italian language largely through Dante Alighieri’s masterpiece, the Divine Comedy.',
+    'Florence was briefly the capital of unified Italy from 1865 to 1871 before Rome took over.',
+  ],
+  whyVisit: [
+    'Stand face-to-face with Michelangelo’s towering marble statue of David.',
+    'Trace the evolution of Renaissance art inside the sunlit corridors of the Uffizi Gallery.',
+    'Watch sunset turn the Arno River gold from Piazzale Michelangelo or Ponte Vecchio.',
+    'Use Florence as an effortless base for Tuscan wine country, Siena, and Pisa.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 46, food: 26, transportation: 5, attractions: 18, activities: 15, shopping: 12, total: 122 },
+    standard: { accommodation: 145, food: 58, transportation: 10, attractions: 30, activities: 40, shopping: 30, total: 313 },
+    luxury: { accommodation: 520, food: 155, transportation: 60, attractions: 48, activities: 145, shopping: 150, total: 1078 },
+  },
+  attractions: [
+    {
+      name: 'Florence Cathedral (Duomo & Brunelleschi’s Dome)',
+      category: 'Cathedral',
+      location: 'Piazza del Duomo',
+      description:
+        'A breathtaking green, white, and pink marble cathedral topped by the world’s largest masonry dome, paired with Giotto’s Bell Tower.',
+      historicalFact:
+        'Climbing the 463 narrow stairs between the dome’s double shells rewards you with sweeping panoramas over red-tiled roofs and Tuscan olive hills.',
+      priceLabel: 'Free church / Est. €15–€30 pass',
+      priceValue: 20,
+      duration: '2–2.5 hrs',
+      officialUrl: 'https://duomo.firenze.it/en/home',
+      image: IMG.florence_duomo,
+    },
+    {
+      name: 'Uffizi Gallery',
+      category: 'Museum',
+      location: 'Piazzale degli Uffizi, 6',
+      description:
+        'Italy’s premier art museum featuring Botticelli’s "Birth of Venus," Leonardo da Vinci, Raphael, Michelangelo, and Caravaggio.',
+      historicalFact:
+        'The word "Uffizi" means "offices"—the building was originally commissioned by Cosimo I de’ Medici in 1560 to house Florence’s administrative courts.',
+      priceLabel: 'Est. €25–€29',
+      priceValue: 29,
+      duration: '2.5–3.5 hrs',
+      officialUrl: 'https://www.uffizi.it/en',
+      image: IMG.uffizi,
+    },
+    {
+      name: 'Galleria dell’Accademia (Michelangelo’s David)',
+      category: 'Museum',
+      location: 'Via Ricasoli, 58/60',
+      description:
+        'Home to Michelangelo’s iconic 5.17-meter marble statue of David, along with his unfinished "Prisoners" sculptures and musical instruments.',
+      historicalFact:
+        'Michelangelo sculpted David from a single abandoned block of Carrara marble that other sculptors had deemed too fragile to work with.',
+      priceLabel: 'Est. €16–€20',
+      priceValue: 16,
+      duration: '1–1.5 hrs',
+      officialUrl: 'https://www.galleriaaccademiafirenze.it/en/',
+      image: IMG.accademia_david,
+    },
+    {
+      name: 'Ponte Vecchio',
+      category: 'Landmark',
+      location: 'Arno River, Centro Storico',
+      description:
+        'Florence’s medieval stone arch bridge famously lined with colorful overhanging goldsmith and jewelry workshops.',
+      historicalFact:
+        'Historically occupied by butchers and tanners, Duke Ferdinando I evicted them in 1593 to remove odors near his elevated private Vasari Corridor above.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30 min',
+      officialUrl: 'https://www.feelflorence.it/en',
+      image: IMG.ponte_vecchio,
+    },
+    {
+      name: 'Pitti Palace & Boboli Gardens',
+      category: 'Palace & Garden',
+      location: 'Piazza de’ Pitti, 1',
+      description:
+        'A colossal Renaissance palace housing royal apartments and art galleries, opening into sprawling amphitheater gardens filled with cypresses and fountains.',
+      historicalFact:
+        'Bought by Eleanor of Toledo (wife of Cosimo I de’ Medici) in 1549, Boboli Gardens became the influential prototype for European royal gardens including Versailles.',
+      priceLabel: 'Est. €16–€22',
+      priceValue: 18,
+      duration: '2–3 hrs',
+      officialUrl: 'https://www.uffizi.it/en/pitti-palace',
+      image: IMG.pitti_palace,
+    },
+    {
+      name: 'Piazzale Michelangelo',
+      category: 'Viewpoint',
+      location: 'Viale Michelangelo (Oltrarno)',
+      description:
+        'A panoramic hilltop terrace across the Arno offering Florence’s single most celebrated postcard view of the Duomo, Palazzo Vecchio, and bridges.',
+      historicalFact:
+        'Designed in 1869 as a tribute to Michelangelo, the square features bronze replicas of several of his famous sculptures including David.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '45–60 min',
+      officialUrl: 'https://www.feelflorence.it/en',
+      image: IMG.piazzale_michelangelo,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'All’Antico Vinaio',
+      location: 'Via dei Neri, 74r',
+      cuisine: 'Florentine Sandwiches',
+      priceCategory: '€',
+      avgMealPrice: 11,
+      description:
+        'World-famous sandwich counter serving warm, crisp schiacciata flatbread generously stuffed with Tuscan prosciutto, pecorino, and truffle cream.',
+      mustTry: 'La Favolosa or La Dante schiacciata',
+      image: IMG.focaccia,
+    },
+    {
+      name: 'Trattoria Cammillo',
+      location: 'Borgo San Jacopo, 57r (Oltrarno)',
+      cuisine: 'Classic Tuscan',
+      priceCategory: '€€€',
+      avgMealPrice: 52,
+      description:
+        'Timeless vaulted-ceiling trattoria cherished since 1945 for handmade pasta, seasonal fried zucchini blossoms, and hearty Tuscan classics.',
+      mustTry: 'Pici pasta & Bistecca alla Fiorentina',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Mercato Centrale Firenze',
+      location: 'Piazza del Mercato Centrale (San Lorenzo)',
+      cuisine: 'Artisanal Food Hall',
+      priceCategory: '€',
+      avgMealPrice: 16,
+      description:
+        'Bustling upstairs food market uniting truffle specialists, fresh pasta makers, wood-fired pizza counters, and Tuscan cheese stalls.',
+      mustTry: 'Fresh tagliatelle & lampredotto panino',
+      image: IMG.pizza,
+    },
+    {
+      name: 'Vivoli / Gelateria La Carraia',
+      location: 'Piazza Nazario Sauro, 25r',
+      cuisine: 'Artisanal Gelato',
+      priceCategory: '€',
+      avgMealPrice: 6,
+      description:
+        'Creamy small-batch gelato celebrated by locals right beside the Arno River bridge, offering rich pistachio, ricotta-fig, and dark chocolate.',
+      mustTry: 'Pistachio & Crema Fiorentina gelato',
+      image: IMG.gelato,
+    },
+  ],
+  localDishes: [
+    { name: 'Schiacciata', desc: 'Crisp, olive-oil brushed Tuscan flatbread packed with cured meats and aged cheese.', image: IMG.focaccia },
+    { name: 'Pappardelle al Cinghiale', desc: 'Wide egg ribbons tossed in rich slow-braised Tuscan wild boar ragù.', image: IMG.pasta },
+    { name: 'Ribollita', desc: 'Hearty rustic Tuscan soup of cannellini beans, cavolo nero, vegetables, and bread.', image: IMG.pasta },
+    { name: 'Affogato & Gelato', desc: 'A scoop of velvety fior di latte gelato drowned in hot Italian espresso.', image: IMG.gelato },
+  ],
+  hotels: [
+    {
+      name: 'Plus Florence',
+      tier: 'budget',
+      category: 'Hostel & Social Hotel',
+      location: 'Via Santa Caterina d’Alessandria, 15',
+      description:
+        'Modern traveler favorite featuring a seasonal outdoor pool, panoramic terrace overlooking the Duomo, and both budget dorms and private ensuite rooms.',
+      pricePerNight: 'Est. €45–€125',
+      bookingUrl: 'https://www.plushostels.com/en/florence',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel David',
+      tier: 'budget',
+      category: '3-Star Charming Hotel',
+      location: 'Viale Michelangelo, 1',
+      description:
+        'Warm family-run villa-hotel near Piazzale Michelangelo with free garden aperitivo hour and a peaceful residential feel.',
+      pricePerNight: 'Est. €125–€195',
+      bookingUrl: 'https://www.hoteldavid.com/',
+      image: IMG.palazzo_vecchio,
+    },
+    {
+      name: 'Four Seasons Hotel Firenze',
+      tier: 'luxury',
+      category: '5-Star Urban Resort',
+      location: 'Borgo Pinti, 99',
+      description:
+        'A Renaissance palazzo and former convent set within Florence’s largest private historic garden, complete with frescoed suites, pool, and spa.',
+      pricePerNight: 'Est. €900–€1,800+',
+      bookingUrl: 'https://www.fourseasons.com/florence/',
+      image: IMG.hotel_luxury,
+    },
+    {
+      name: 'Portrait Firenze',
+      tier: 'luxury',
+      category: '5-Star Riverside Suite Hotel',
+      location: 'Lungarno degli Acciaiuoli, 4',
+      description:
+        'Intimate Ferragamo-owned boutique masterpiece right beside Ponte Vecchio offering bespoke suites with uninterrupted Arno River views.',
+      pricePerNight: 'Est. €850–€1,650+',
+      bookingUrl: 'https://www.lungarnocollection.com/portrait-firenze/',
+      image: IMG.ponte_vecchio,
+    },
+  ],
+  transportation: [
+    { mode: 'Walking', price: 'Free', info: 'Nearly every top sight sits within a 15–20 minute walk inside the flat pedestrian historic center.' },
+    { mode: 'Trams (Gest)', price: '€1.70 / 90 min', info: 'Fast modern Line T2 links Florence Airport (FLR) straight to Santa Maria Novella station in ~20 minutes.' },
+    { mode: 'Buses (Autolinee Toscane)', price: '€1.70 / 90 min', info: 'Useful for uphill climbs to Piazzale Michelangelo (Lines 12/13) and nearby Fiesole.' },
+    { mode: 'Trains', price: 'Regional from €5–€12', info: 'Santa Maria Novella station connects directly to Pisa (~1 hr), Siena, Bologna (~38 min), Rome, and Venice.' },
+    { mode: 'Taxis', price: 'Est. €22–€28 (airport)', info: 'Fixed fare between Florence Airport and the city center (plus small luggage/holiday surcharges). Find licensed white taxis at ranks.' },
+    { mode: 'Car Rental', price: 'Best for Tuscany only', info: 'Avoid driving inside Florence’s strict ZTL camera zone. Pick up a rental near the airport or outer streets for Chianti road trips.' },
+  ],
+  activities: [
+    {
+      name: 'Chianti Vineyard & Wine Tasting Tour',
+      category: 'Food & Wine',
+      duration: '5–6 hrs',
+      description: 'Venture into rolling Tuscan hills to tour historic cellars, olive groves, and taste Chianti Classico wines.',
+      costLabel: 'Est. €65–€115',
+      priceValue: 85,
+      image: IMG.wine_tasting,
+    },
+    {
+      name: 'Handmade Tuscan Pasta Cooking Class',
+      category: 'Cooking Class',
+      duration: '3 hrs',
+      description: 'Knead traditional pici and ravioli dough from scratch, finish with a Tuscan lunch and regional pairing.',
+      costLabel: 'Est. €60–€90',
+      priceValue: 75,
+      image: IMG.cooking_class,
+    },
+    {
+      name: 'Countryside Cycling Through Tuscan Hills',
+      category: 'Adventure',
+      duration: '4 hrs',
+      description: 'Pedal gentle e-bike or road routes lined with cypress trees and panoramic views back toward Florence.',
+      costLabel: 'Est. €70–€110',
+      priceValue: 85,
+      image: IMG.hero_tuscany,
+    },
+    {
+      name: 'Palazzo Vecchio & Piazza della Signoria Tour',
+      category: 'Guided Tour',
+      duration: '2 hrs',
+      description: 'Step inside the Medici seat of power and discover secret passages hidden behind monumental Renaissance frescoes.',
+      costLabel: 'Est. €35–€65',
+      priceValue: 45,
+      image: IMG.palazzo_vecchio,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Genuine Tuscan Leather',
+      description: 'Bags, jackets, journals, and belts crafted using traditional vegetable-tanning techniques. Visit Scuola del Cuoio for verified quality.',
+      priceRange: 'Est. €35–€250+',
+      whereToBuy: 'Scuola del Cuoio (Santa Croce) & Oltrarno',
+      image: IMG.leather_goods,
+    },
+    {
+      name: 'Florentine Extra Virgin Olive Oil',
+      description: 'Peppery green cold-pressed olive oil from hillside estates around Florence, ideal in travel-safe tins.',
+      priceRange: 'Est. €12–€30',
+      whereToBuy: 'Mercato Centrale & enotecas',
+      image: IMG.italian_olive_oil,
+    },
+    {
+      name: 'Hand-Painted Florentine Paper & Gold Jewelry',
+      description: 'Iconic peacock-patterned stationery and classic 18k Florentine goldsmith keepsakes along Ponte Vecchio.',
+      priceRange: 'Est. €10–€200+',
+      whereToBuy: 'Oltrarno bookbinders & Ponte Vecchio',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Cantucci Biscuits & Vin Santo',
+      description: 'Crunchy twice-baked Tuscan almond biscuits traditionally dipped in sweet amber dessert wine.',
+      priceRange: 'Est. €6–€22',
+      whereToBuy: 'Historic bakeries (forni)',
+      image: IMG.espresso,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Firenzecard (72-Hour Museum Pass)',
+      type: 'Tourist Pass',
+      details: 'Est. €85 for 72 hours covering 60+ museums including the Uffizi, Accademia, and Palazzo Vecchio. Under-18 family members typically enter free with a cardholder.',
+      verify: true,
+    },
+    {
+      title: 'Uffizi Afternoon Reduced Ticket',
+      type: 'Museum Offer',
+      details: 'Discounted afternoon entry (typically after 4:00 PM) is offered at ~€16 on the day / ~€20 in advance compared with standard peak pricing. Confirm exact hours online.',
+      verify: true,
+    },
+    {
+      title: 'EU Under-25 & Under-18 State Rates',
+      type: 'Student / Youth Discount',
+      details: 'State museums (Uffizi, Accademia, Pitti) offer ~€2 entry for EU citizens aged 18–25 and free admission for visitors under 18 with valid ID.',
+      verify: true,
+    },
+    {
+      title: 'Domenica al Museo (First Sunday Free)',
+      type: 'Public Offer',
+      details: 'Free entry at participating Italian state museums on the first Sunday of each month. Expect long morning lines.',
+      verify: true,
+    },
+  ],
+}

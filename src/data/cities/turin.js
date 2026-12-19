@@ -1,0 +1,316 @@
+import { IMG } from '../images'
+
+export const turin = {
+  slug: 'turin',
+  name: 'Turin',
+  region: 'Piedmont',
+  coordinates: [45.0703, 7.6869],
+  heroImage: IMG.turin_hero,
+  tagline: 'Regal Baroque boulevards, snow-capped Alps, historic chocolate cafés, and world-class museums.',
+  shortDescription:
+    'Italy’s first national capital exudes refined elegance with grand Savoy palaces, miles of stately porticoes, the soaring Mole Antonelliana, the world’s finest Egyptian Museum outside Cairo, and rich gianduja chocolate.',
+  categories: ['Art & Culture', 'History', 'Food', 'Budget Friendly'],
+  highlights: ['Mole Antonelliana', 'Egyptian Museum', 'Gianduja Chocolate'],
+  bestTimeToVisit: 'April–June & September–November (crisp Alpine views & autumn truffle season)',
+  recommendedDays: '2–3 Days',
+  airportCode: 'TRN',
+  localTip:
+    'Stop at a chandelier-lit historic café like Al Bicerin or Caffè Fiorio for a warm layered Bicerin (espresso, hot chocolate, and sweet cream).',
+  historicalFacts: [
+    'Turin served as the very first capital of unified Italy from 1861 to 1865 and was the royal seat of the House of Savoy.',
+    'The city’s Museo Egizio (Egyptian Museum) is the oldest museum dedicated to ancient Egypt in the world, founded in 1824.',
+    'Turin invented "gianduja" chocolate (hazelnut + cocoa) in the 19th century—the direct culinary ancestor of modern hazelnut spreads.',
+    'Automaker Fiat was founded in Turin in 1899, shaping Italy’s iconic industrial and design heritage.',
+  ],
+  whyVisit: [
+    'Enjoy aristocratic Parisian-style squares framed directly by snow-dusted Alpine peaks.',
+    'Explore the National Museum of Cinema inside the dramatic Mole Antonelliana spire.',
+    'Wander serene riverside parks and Baroque castles with far fewer tourist crowds than Rome or Florence.',
+    'Treat yourself to Piedmontese hazelnut chocolate, espresso culture, and comforting alpine cuisine.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 38, food: 24, transportation: 6, attractions: 15, activities: 12, shopping: 12, total: 107 },
+    standard: { accommodation: 115, food: 50, transportation: 10, attractions: 24, activities: 32, shopping: 28, total: 259 },
+    luxury: { accommodation: 370, food: 135, transportation: 48, attractions: 38, activities: 115, shopping: 120, total: 826 },
+  },
+  attractions: [
+    {
+      name: 'Mole Antonelliana & National Museum of Cinema',
+      category: 'Iconic Landmark',
+      location: 'Via Montebello, 20',
+      description:
+        'Turin’s unmistakable 167-meter soaring brick spire housing an immersive cinema museum and a glass panoramic elevator straight to the viewing terrace.',
+      historicalFact:
+        'Originally begun as a synagogue in 1863 by Alessandro Antonelli, it stood as Europe’s tallest masonry building upon completion.',
+      priceLabel: 'Est. €15–€20',
+      priceValue: 18,
+      duration: '2 hrs',
+      officialUrl: 'https://www.museocinema.it/en',
+      image: IMG.mole_antonelliana,
+    },
+    {
+      name: 'Museo Egizio (Egyptian Museum)',
+      category: 'Museum',
+      location: 'Via Accademia delle Scienze, 6',
+      description:
+        'Internationally acclaimed collection showcasing monumental pharaoh statues, painted coffins, papyri, and intact tomb treasures across four modern floors.',
+      historicalFact:
+        'With over 40,000 artifacts (more than 3,300 on display), it holds the largest ancient Egyptian collection outside Egypt.',
+      priceLabel: 'Est. €18',
+      priceValue: 18,
+      duration: '2.5–3 hrs',
+      officialUrl: 'https://www.museoegizio.it/en/',
+      image: IMG.egyptian_museum_turin,
+    },
+    {
+      name: 'Royal Palace of Turin (Musei Reali)',
+      category: 'UNESCO Palace',
+      location: 'Piazzetta Reale, 1',
+      description:
+        'Opulent Baroque royal residence of the House of Savoy featuring gilded throne rooms, the Royal Armory, Chapel of the Holy Shroud, and serene gardens.',
+      historicalFact:
+        'Its Baroque interiors were designed across three centuries by masters including Filippo Juvarra and Guarino Guarini.',
+      priceLabel: 'Est. €15',
+      priceValue: 15,
+      duration: '2–2.5 hrs',
+      officialUrl: 'https://museireali.beniculturali.it/en/',
+      image: IMG.royal_palace_turin,
+    },
+    {
+      name: 'Piazza San Carlo',
+      category: 'Historic Square',
+      location: 'Via Roma',
+      description:
+        'Known affectionately as "Turin’s drawing room," this symmetrical Baroque square is bordered by twin churches and Italy’s grandest historic cafés.',
+      historicalFact:
+        'Look for the brass bull embedded under the portico pavement near Caffè Torino—stepping gently on it is said to bring good fortune.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30–45 min',
+      officialUrl: 'https://www.turismotorino.org/en',
+      image: IMG.piazza_san_carlo,
+    },
+    {
+      name: 'Castello del Valentino & Park',
+      category: 'Castle & Park',
+      location: 'Viale Mattioli, 39 (Po River)',
+      description:
+        'A French-château-inspired UNESCO Baroque castle framed by the Po River and Turin’s sprawling leafy riverside park with medieval village replica.',
+      historicalFact:
+        'Its distinctive steep slate roofs and four corner towers reflect the royal Savoy ties to the French court in the 17th century.',
+      priceLabel: 'Free park (limited interior)',
+      priceValue: 0,
+      duration: '1–1.5 hrs',
+      officialUrl: 'https://www.turismotorino.org/en',
+      image: IMG.valentino_castle,
+    },
+    {
+      name: 'Basilica of Superga',
+      category: 'Hilltop Basilica',
+      location: 'Strada Basilica di Superga, 73',
+      description:
+        'Grand yellow-and-white Baroque basilica perched high atop Superga hill, reached by a charming vintage rack-railway tram with sweeping Alpine views.',
+      historicalFact:
+        'Built by Duke Victor Amadeus II to fulfill a vow after the victorious 1706 Siege of Turin, its crypt contains the royal tombs of the Savoy dynasty.',
+      priceLabel: 'Free church / Tram est. €6–€9',
+      priceValue: 8,
+      duration: '2–3 hrs',
+      officialUrl: 'https://www.basilicadisuperga.com/en/',
+      image: IMG.superga,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Caffè Al Bicerin (1763)',
+      location: 'Piazza della Consolata, 5',
+      cuisine: 'Historic Chocolate Café',
+      priceCategory: '€€',
+      avgMealPrice: 12,
+      description:
+        'Tiny marble-and-wood 18th-century café where Turin’s signature layered chocolate-espresso-cream drink was invented and savored by Cavour and Nietzsche.',
+      mustTry: 'Original Bicerin & hazelnut cookies',
+      image: IMG.turin_bicerin,
+    },
+    {
+      name: 'Porto di Savona',
+      location: 'Piazza Vittorio Veneto, 2',
+      cuisine: 'Traditional Piedmontese',
+      priceCategory: '€€',
+      avgMealPrice: 32,
+      description:
+        'Warm classic trattoria beneath the arcades of Europe’s widest riverside square, serving rich comfort plates since 1863.',
+      mustTry: 'Agnolotti del plin & vitello tonnato',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Piola da Cianci',
+      location: 'Largo IV Marzo, 9/b',
+      cuisine: 'Casual Local Piola',
+      priceCategory: '€',
+      avgMealPrice: 17,
+      description:
+        'Bustling, joyful neighborhood dining room offering traditional Piedmontese starters and fresh tajarin pasta at amazingly honest prices.',
+      mustTry: 'Tajarin al ragù & bonet dessert',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Guido Gobino / Peyrano',
+      location: 'Via Lagrange, 1',
+      cuisine: 'Master Chocolatier',
+      priceCategory: '€€',
+      avgMealPrice: 15,
+      description:
+        'Celebrated Turin artisan chocolate shop crafting silky hazelnut gianduiotti and velvety sea-salt dark chocolate cubes.',
+      mustTry: 'Gianduiotto & Tourinot chocolates',
+      image: IMG.italian_chocolate,
+    },
+  ],
+  localDishes: [
+    { name: 'Bicerin', desc: 'Iconic layered glass of steaming espresso, thick dark hot chocolate, and cold whipped cream.', image: IMG.turin_bicerin },
+    { name: 'Gianduiotto', desc: 'Silky triangular ingot chocolate blended with roasted Piedmontese Tonda Gentile hazelnuts.', image: IMG.italian_chocolate },
+    { name: 'Agnolotti del Plin', desc: 'Tiny "pinched" Piedmontese pasta pockets filled with slow-roasted meat and butter-sage glaze.', image: IMG.tortellini },
+    { name: 'Tajarin', desc: 'Ultra-thin golden ribbon pasta made with abundant farm egg yolks, divine with truffle or ragù.', image: IMG.pasta },
+  ],
+  hotels: [
+    {
+      name: 'Combo Torino',
+      tier: 'budget',
+      category: 'Design Hostel & Guesthouse',
+      location: 'Corso Regina Margherita, 128',
+      description:
+        'Bright creative hostel right beside Europe’s largest open-air market (Porta Palazzo) with hip common kitchen, bar, and stylish rooms.',
+      pricePerNight: 'Est. €35–€90',
+      bookingUrl: 'https://thisiscombo.com/location/turin/',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel Victoria & Iside Spa',
+      tier: 'budget',
+      category: '4-Star Charming Value Hotel',
+      location: 'Via Nino Costa, 4',
+      description:
+        'English-country-house charm tucked near Via Roma and Piazza San Carlo featuring cozy lounges and an optional serene underground spa.',
+      pricePerNight: 'Est. €115–€185',
+      bookingUrl: 'https://www.hotelvictoria-torino.com/en/',
+      image: IMG.piazza_san_carlo,
+    },
+    {
+      name: 'Principi di Piemonte | UNA Esperienze',
+      tier: 'luxury',
+      category: '5-Star Grand Hotel',
+      location: 'Via Piero Gobetti, 15',
+      description:
+        'Turin’s most distinguished 5-star landmark boasting Art Deco grandeur, panoramic Alpine suite views, a grand mosaic ballroom, and spa.',
+      pricePerNight: 'Est. €360–€780+',
+      bookingUrl: 'https://www.gruppouna.it/en/esperienze/principi-di-piemonte',
+      image: IMG.hotel_luxury,
+    },
+    {
+      name: 'Grand Hotel Sitea',
+      tier: 'luxury',
+      category: '5-Star Historic Classic',
+      location: 'Via Carlo Alberto, 35',
+      description:
+        'Refined heritage luxury hotel just steps from the Egyptian Museum, home to the acclaimed Michelin-starred Carignano restaurant.',
+      pricePerNight: 'Est. €320–€680+',
+      bookingUrl: 'https://www.grandhotelsitea.it/en/',
+      image: IMG.royal_palace_turin,
+    },
+  ],
+  transportation: [
+    { mode: 'Metro & Trams (GTT)', price: '€1.90–€2.00 / 100 min', info: 'Driverless Metro Line 1 links Porta Nuova & Porta Susa rail stations; scenic vintage trams cross the historic center.' },
+    { mode: 'Historic Rack Railway (Sassi–Superga)', price: 'Est. €6–€9 round-trip', info: 'Classic red-and-cream 1934 cable tram climbs steeply to the Basilica of Superga overlooking the Alps.' },
+    { mode: 'Airport Train / Bus', price: 'Est. €3.50–€7.50', info: 'SFM train or Arriva bus connects Turin Airport (TRN) smoothly to Porta Susa and Porta Nuova stations in ~30–45 minutes.' },
+    { mode: 'Trains', price: 'High-speed hub', info: 'Direct Frecciarossa & Italo trains reach Milan in under 1 hour and connect easily to Florence and Rome.' },
+    { mode: 'Taxis', price: 'Est. €35–€45 (airport)', info: 'Metered city rides and flat airport transfers available from licensed white taxis at official ranks.' },
+    { mode: 'Walking', price: 'Free', info: 'Turin’s elegant straight boulevards and 18 km of continuous covered porticoes make exploring effortless in any weather.' },
+  ],
+  activities: [
+    {
+      name: 'Royal Chocolate & Historic Café Walk',
+      category: 'Food & Culture',
+      duration: '2 hrs',
+      description: 'Visit Turin’s gilded 19th-century cafés and artisan chocolatiers while tasting gianduiotti, hot chocolate, and Bicerin.',
+      costLabel: 'Est. €30–€50',
+      priceValue: 38,
+      image: IMG.turin_bicerin,
+    },
+    {
+      name: 'Scenic Ride on the Superga Rack Railway',
+      category: 'Scenic & Heritage',
+      duration: '2.5 hrs',
+      description: 'Step aboard a vintage 1930s wooden tramway climbing up lush hills for dazzling sunset views of the Alps.',
+      costLabel: 'Est. €6–€15',
+      priceValue: 9,
+      image: IMG.superga,
+    },
+    {
+      name: 'Venaria Reale Baroque Palace Day Trip',
+      category: 'Guided & Cultural',
+      duration: 'Half day',
+      description: 'Tour Piedmont’s "Versailles"—sweeping white-and-gold galleries and expansive manicured royal gardens 30 min outside town.',
+      costLabel: 'Est. €20–€35',
+      priceValue: 22,
+      image: IMG.royal_palace_turin,
+    },
+    {
+      name: 'Porta Palazzo Market & Vermouth Tasting',
+      category: 'Food & Wine',
+      duration: '2 hrs',
+      description: 'Explore Europe’s biggest outdoor produce market and sample Turin’s signature aromatic botanical vermouth aperitivo.',
+      costLabel: 'Est. €30–€55',
+      priceValue: 40,
+      image: IMG.wine_tasting,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Artisanal Gianduiotti Chocolates',
+      description: 'Velvety gold-foil hazelnut chocolates crafted by legendary houses like Caffarel, Guido Gobino, and Peyrano.',
+      priceRange: 'Est. €10–€35',
+      whereToBuy: 'Via Roma & Via Lagrange chocolatiers',
+      image: IMG.italian_chocolate,
+    },
+    {
+      name: 'Piedmontese Vermouth',
+      description: 'Aromatic wine infused with Alpine herbs and spices—Turin invented modern vermouth in 1786.',
+      priceRange: 'Est. €15–€35',
+      whereToBuy: 'Historic enotecas & Eataly Lingotto',
+      image: IMG.wine_tasting,
+    },
+    {
+      name: 'Roasted Piedmont Hazelnuts & Spreads',
+      description: 'Pure jars of velvety hazelnut-cocoa cream made with protected Tonda Gentile hazelnuts.',
+      priceRange: 'Est. €8–€22',
+      whereToBuy: 'Porta Palazzo & specialty delis',
+      image: IMG.italian_chocolate,
+    },
+    {
+      name: 'Cinema & Mole Antonelliana Posters',
+      description: 'Vintage Italian movie prints, postcards, and Egyptian Museum art books.',
+      priceRange: 'Est. €5–€30',
+      whereToBuy: 'Museum bookshops & Via Po arcades',
+      image: IMG.mole_antonelliana,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Torino+Piemonte Card (24h–120h)',
+      type: 'Tourist Pass',
+      details: 'Includes free or heavily discounted admission to over 200 museums and palaces (Royal Palace, Egyptian Museum, Cinema Museum, Venaria Reale) plus optional GTT transit add-on. Check turismotorino.org.',
+      verify: true,
+    },
+    {
+      title: 'EU Youth & First Sunday Free',
+      type: 'Student / Public Offer',
+      details: 'State sites including Musei Reali offer €2 reduced tickets for EU ages 18–24, free under 18, and participate in Domenica al Museo on the first Sunday of each month.',
+      verify: true,
+    },
+    {
+      title: 'National Cinema Museum Combo',
+      type: 'Combo Ticket',
+      details: 'Booking Cinema Museum + Mole panoramic glass lift together saves slightly compared with buying separately; verify availability ahead on weekends.',
+      verify: true,
+    },
+  ],
+}

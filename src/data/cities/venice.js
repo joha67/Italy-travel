@@ -1,0 +1,322 @@
+import { IMG } from '../images'
+
+export const venice = {
+  slug: 'venice',
+  name: 'Venice',
+  region: 'Veneto',
+  coordinates: [45.4408, 12.3155],
+  heroImage: IMG.venice_hero,
+  tagline: 'A floating dream of shimmering canals, Gothic palaces, and lantern-lit bridges.',
+  shortDescription:
+    'Built across 118 lagoon islands linked by over 400 bridges, Venice replaces roads with waterways, blending Byzantine splendor, glassmaking heritage, and timeless romance.',
+  categories: ['Romance', 'Art & Culture', 'History', 'Coastal'],
+  highlights: ['Grand Canal', "St. Mark's Square", 'Murano & Burano'],
+  bestTimeToVisit: 'April–May & September–October (mild weather, fewer summer crowds)',
+  recommendedDays: '2–3 Days',
+  airportCode: 'VCE',
+  localTip:
+    'Step just two streets away from San Marco or Rialto and Venice transforms into a tranquil, atmospheric maze of hidden squares and local bacari.',
+  historicalFacts: [
+    'Venice rests atop millions of densely packed wooden piles (mostly alder and oak) driven deep into lagoon clay over 1,000 years ago; deprived of oxygen underwater, the wood petrified like stone.',
+    'The Venetian Republic (La Serenissima) remained an independent maritime powerhouse for more than 1,100 years (697–1797).',
+    'In 1291, all glassmaking furnaces were relocated to Murano island to protect the wooden city from accidental fires.',
+    'Traditional gondolas are strictly painted black under a 17th-century Senate law aimed at curbing extravagant displays of wealth.',
+  ],
+  whyVisit: [
+    'Drift along the Grand Canal by vaporetto or gondola framed by marble palazzi.',
+    'Marvel at the golden mosaics of St. Mark’s Basilica and the Gothic rooms of Doge’s Palace.',
+    'Island-hop to Murano for glassblowing workshops and rainbow-painted Burano.',
+    'Sample authentic cicchetti (Venetian tapas) alongside a Spritz in lively canal-side wine bars.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 58, food: 30, transportation: 15, attractions: 18, activities: 15, shopping: 12, total: 148 },
+    standard: { accommodation: 180, food: 65, transportation: 25, attractions: 32, activities: 50, shopping: 30, total: 382 },
+    luxury: { accommodation: 590, food: 170, transportation: 95, attractions: 50, activities: 175, shopping: 140, total: 1220 },
+  },
+  attractions: [
+    {
+      name: "St. Mark's Square & Basilica",
+      category: 'Landmark',
+      location: 'Piazza San Marco',
+      description:
+        'Venice’s iconic marble square crowned by the shimmering golden domes and Italo-Byzantine mosaics of St. Mark’s Basilica.',
+      historicalFact:
+        'Over 8,000 square meters of gleaming gold-leaf glass mosaics cover the basilica’s ceilings and arches, earning it the nickname "Chiesa d’Oro" (Church of Gold).',
+      priceLabel: 'Est. €3–€10 (interior)',
+      priceValue: 6,
+      duration: '1–1.5 hrs',
+      officialUrl: 'https://www.basilicasanmarco.it/?lang=en',
+      image: IMG.st_marks_square,
+    },
+    {
+      name: "Doge's Palace (Palazzo Ducale)",
+      category: 'Palace & Museum',
+      location: 'Piazza San Marco, 1',
+      description:
+        'The pink-and-white Gothic seat of the former Venetian Republic, home to opulent council chambers, Tintoretto masterpieces, and historic prisons.',
+      historicalFact:
+        'Its Great Council Chamber is one of the largest rooms in Europe and displays Tintoretto’s "Paradise," among the largest oil-on-canvas paintings ever created.',
+      priceLabel: 'Est. €30–€35',
+      priceValue: 30,
+      duration: '2–3 hrs',
+      officialUrl: 'https://palazzoducale.visitmuve.it/en/home/',
+      image: IMG.doges_palace,
+    },
+    {
+      name: 'Rialto Bridge',
+      category: 'Landmark',
+      location: 'Sestiere San Polo / San Marco',
+      description:
+        'The oldest and most famous of the four bridges spanning the Grand Canal, lined with artisan arcades overlooking constant boat traffic.',
+      historicalFact:
+        'Completed in 1591 by Antonio da Ponte, its daring single stone arch was widely predicted by rivals to collapse—yet it has stood firm for over four centuries.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30 min',
+      officialUrl: 'https://www.veneziaunica.it/en',
+      image: IMG.rialto_bridge,
+    },
+    {
+      name: 'Bridge of Sighs',
+      category: 'Landmark',
+      location: 'Piazza San Marco (Rio di Palazzo)',
+      description:
+        'An enclosed white limestone bridge connecting the Doge’s Palace interrogation rooms to the historic prisons across the canal.',
+      historicalFact:
+        'Named by poet Lord Byron in the 19th century, legend claims prisoners sighed as they caught their last glimpse of sunny Venice through its carved stone lattice windows.',
+      priceLabel: 'Free exterior / Incl. w/ Palace',
+      priceValue: 0,
+      duration: '20 min',
+      officialUrl: 'https://palazzoducale.visitmuve.it/en/home/',
+      image: IMG.bridge_of_sighs,
+    },
+    {
+      name: 'Murano Island',
+      category: 'Island',
+      location: 'Venetian Lagoon (Vaporetto Line 4.1 / 12)',
+      description:
+        'Renowned worldwide for centuries of artisanal glassblowing, peaceful canals, and the historic Glass Museum.',
+      historicalFact:
+        'Murano’s master glassmakers once held unique civic privileges in Venice—yet were forbidden from leaving the republic to protect their trade secrets.',
+      priceLabel: 'Free (vaporetto ticket)',
+      priceValue: 10,
+      duration: '2–3 hrs',
+      officialUrl: 'https://www.veneziaunica.it/en',
+      image: IMG.murano,
+    },
+    {
+      name: 'Burano Island',
+      category: 'Island',
+      location: 'Northern Lagoon (Vaporetto Line 12)',
+      description:
+        'A joyful fishing village famous for vivid candy-colored houses reflected in narrow canals and centuries-old handmade lace craft.',
+      historicalFact:
+        'Local tradition says fishermen painted their houses bright shades so they could spot their homes through dense winter lagoon fog.',
+      priceLabel: 'Free (vaporetto ticket)',
+      priceValue: 10,
+      duration: '2–3 hrs',
+      officialUrl: 'https://www.veneziaunica.it/en',
+      image: IMG.burano,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Cantina Do Mori',
+      location: 'Sottoportico dei Do Mori, 429 (Rialto)',
+      cuisine: 'Traditional Bàcaro & Cicchetti',
+      priceCategory: '€',
+      avgMealPrice: 15,
+      description:
+        'Operating since 1462, this atmospheric standing-room wine bar hangs copper pots from the ceiling and serves legendary Venetian small bites.',
+      mustTry: 'Francobollo sandwiches & baccalà mantecato',
+      image: IMG.venice_cicchetti,
+    },
+    {
+      name: 'Osteria Alle Testiere',
+      location: 'Calle del Mondo Novo, 5801 (Castello)',
+      cuisine: 'Lagoon Seafood',
+      priceCategory: '€€€',
+      avgMealPrice: 65,
+      description:
+        'Intimate 22-seat neighborhood gem praised for daily market-fresh Adriatic seafood prepared with minimal fuss and bright seasonal herbs.',
+      mustTry: 'Clam gnocchi or grilled razor clams',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Dal Moro’s Fresh Pasta to Go',
+      location: 'Calle de la Casseleria, 5324',
+      cuisine: 'Quick Fresh Pasta',
+      priceCategory: '€',
+      avgMealPrice: 11,
+      description:
+        'A casual local favorite making fresh extruded pasta daily with classic Italian sauces served in takeaway boxes—ideal between sights.',
+      mustTry: 'Squid ink pasta (Nero di Seppia)',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Ristorante Alle Corone',
+      location: 'Campo de la Fava, 5527',
+      cuisine: 'Refined Venetian',
+      priceCategory: '€€€',
+      avgMealPrice: 68,
+      description:
+        'Elegant dining room blending Venetian maritime traditions with delicate contemporary plating, artisanal breads, and regional Veneto wines.',
+      mustTry: 'Risotto di gò & tiramisu',
+      image: IMG.tiramisu,
+    },
+  ],
+  localDishes: [
+    { name: 'Cicchetti', desc: 'Venetian bite-sized crostini topped with creamed cod, marinated sardines, or meatballs.', image: IMG.venice_cicchetti },
+    { name: 'Tiramisu', desc: 'Believed to originate in the Veneto region: espresso-soaked ladyfingers and velvety mascarpone.', image: IMG.tiramisu },
+    { name: 'Risotto al Nero di Seppia', desc: 'Rich, savory lagoon risotto tinted dark with cuttlefish ink.', image: IMG.risotto },
+    { name: 'Sarde in Saor', desc: 'Sweet-and-sour sardines marinated with slow-cooked onions, raisins, and pine nuts.', image: IMG.focaccia },
+  ],
+  hotels: [
+    {
+      name: 'Generator Venice',
+      tier: 'budget',
+      category: 'Design Hostel (Giudecca Island)',
+      location: 'Fondamenta delle Zitelle, 86',
+      description:
+        'Stylish converted grain warehouse just one short vaporetto stop across the water from St. Mark’s Square, with canal views, dorms, and private rooms.',
+      pricePerNight: 'Est. €45–€130',
+      bookingUrl: 'https://staygenerator.com/hostels/venice',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Combo Venezia',
+      tier: 'budget',
+      category: 'Guesthouse & Hostel (Cannaregio)',
+      location: 'Campo dei Gesuiti, 4878',
+      description:
+        'Housed in a serene restored 12th-century monastery with leafy cloisters, modern rooms, and easy access to Murano/Burano ferries.',
+      pricePerNight: 'Est. €55–€155',
+      bookingUrl: 'https://thisiscombo.com/location/venice/',
+      image: IMG.burano,
+    },
+    {
+      name: 'Hotel Danieli, Venice',
+      tier: 'luxury',
+      category: '5-Star Historic Palace',
+      location: 'Riva degli Schiavoni, 4196',
+      description:
+        'Three interconnected 14th-to-19th-century Gothic palaces steps from the Doge’s Palace, featuring grand gilded staircases and a rooftop lagoon terrace.',
+      pricePerNight: 'Est. €750–€1,500+',
+      bookingUrl: 'https://www.booking.com/searchresults.html?ss=Hotel+Danieli+Venice',
+      image: IMG.hotel_danieli,
+    },
+    {
+      name: 'Gritti Palace, a Luxury Collection Hotel',
+      tier: 'luxury',
+      category: '5-Star Grand Canal Icon',
+      location: 'Campo Santa Maria del Giglio, 2467',
+      description:
+        'Former residence of Doge Andrea Gritti offering priceless antiques, private canal jetties, and iconic views toward Santa Maria della Salute.',
+      pricePerNight: 'Est. €900–€1,900+',
+      bookingUrl: 'https://www.marriott.com/en-us/hotels/vcegl-the-gritti-palace-a-luxury-collection-hotel-venice/overview/',
+      image: IMG.hotel_luxury,
+    },
+  ],
+  transportation: [
+    { mode: 'Vaporetto (Water Bus)', price: '€9.50 single / €25 24h', info: 'ACTV public water buses run along the Grand Canal (Line 1) and connect Murano, Burano, Lido, and Piazzale Roma.' },
+    { mode: 'Gondola Ride', price: 'Est. €90 / 30 min (day)', info: 'Fixed official daytime rate per boat (up to 5 guests); higher rate after 7 PM. For a €2 crossing, try a standing "Traghetto" ferry.' },
+    { mode: 'Trains', price: 'Regional from €3–€15', info: 'Venezia Santa Lucia station sits directly on the Grand Canal, linking seamlessly by high-speed rail to Milan, Verona, Bologna, and Florence.' },
+    { mode: 'Metro & Trams', price: 'Mainland only', info: 'Historic Venice has no cars, metro, or trams! Trams and buses serve Mestre on the mainland and terminate at Piazzale Roma.' },
+    { mode: 'Water Taxis', price: 'Est. €70–€130+', info: 'Sleek wooden private motorboats offer fast transfers from Marco Polo Airport (VCE) directly to canal-side hotel piers.' },
+    { mode: 'Walking', price: 'Free', info: 'Venice is one of the world’s best walking cities. Expect lots of small arched bridges—pack light wheeled luggage or a backpack.' },
+  ],
+  activities: [
+    {
+      name: 'Classic Gondola Ride Through Back Canals',
+      category: 'Boat Trip',
+      duration: '30–40 min',
+      description: 'Glide beneath centuries-old stone footbridges and quiet palace facades away from the busiest crowds.',
+      costLabel: 'Est. €90–€110/boat',
+      priceValue: 35,
+      image: IMG.gondola_ride,
+    },
+    {
+      name: 'Murano Glassblowing & Burano Boat Day Trip',
+      category: 'Cultural & Boat',
+      duration: '4–5 hrs',
+      description: 'Watch master artisans shape molten glass in Murano before exploring lace workshops and vivid canals on Burano.',
+      costLabel: 'Est. €25–€65',
+      priceValue: 35,
+      image: IMG.burano,
+    },
+    {
+      name: 'Traditional Venetian Mask Painting Workshop',
+      category: 'Cultural Experience',
+      duration: '1.5–2 hrs',
+      description: 'Paint and gild your own papier-mâché Carnival mask inside a real artisan studio to bring home.',
+      costLabel: 'Est. €45–€75',
+      priceValue: 55,
+      image: IMG.venetian_mask,
+    },
+    {
+      name: 'Twilight St. Mark’s Square Photography Stroll',
+      category: 'Photography',
+      duration: '2 hrs',
+      description: 'Capture reflections across Piazza San Marco and the Grand Canal once day-trippers depart.',
+      costLabel: 'Free / Guided €45',
+      priceValue: 0,
+      image: IMG.piazza_san_marco_night,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Authentic Murano Glass',
+      description: 'Jewelry, tumblers, and sculptures crafted on Murano. Look for the official "Vetro Artistico® Murano" trademark sticker.',
+      priceRange: 'Est. €15–€150+',
+      whereToBuy: 'Murano workshops & certified galleries',
+      image: IMG.murano_souvenir,
+    },
+    {
+      name: 'Handmade Carnival Mask',
+      description: 'True Venetian masks are made from light papier-mâché (cartapesta), not heavy imported plastic.',
+      priceRange: 'Est. €25–€120',
+      whereToBuy: 'Dorsoduro & San Polo mask ateliers',
+      image: IMG.venetian_mask,
+    },
+    {
+      name: 'Burano Handmade Lace',
+      description: 'Delicate embroidered handkerchiefs, doilies, and bridal accents reflecting centuries of island craftsmanship.',
+      priceRange: 'Est. €20–€100+',
+      whereToBuy: 'Burano island boutiques',
+      image: IMG.burano,
+    },
+    {
+      name: 'Marbled Paper Stationery',
+      description: 'Traditional hand-marbled journals, bookmarks, and Venetian prints produced using historic wooden presses.',
+      priceRange: 'Est. €10–€45',
+      whereToBuy: 'San Marco & Dorsoduro paper shops',
+      image: IMG.ceramics_italy,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Venezia Unica City Pass',
+      type: 'Tourist Pass',
+      details: 'Modular official pass combining ACTV water buses, Civic Museums (from ~€52.90 for adult cultural bundles), and church passes. Youth discounts available for ages 6–29.',
+      verify: true,
+    },
+    {
+      title: 'Rolling Venice Card (Ages 6–29)',
+      type: 'Youth / Student Offer',
+      details: 'Historically offers discounted 72-hour ACTV transit passes plus museum reductions for young visitors. Verify current card fee & validity on veneziaunica.it.',
+      verify: true,
+    },
+    {
+      title: "St. Mark's Square Museums Advance Rate",
+      type: 'Early Booking Offer',
+      details: 'Booking Doge’s Palace combo tickets 30+ days ahead online saves ~€5 compared with standard on-site pricing (~€30 vs €35).',
+      verify: true,
+    },
+    {
+      title: 'Venice Day-Tripper Access Fee Notice',
+      type: 'Important Visitor Info',
+      details: 'On selected peak calendar dates, day-trippers may need to register and pay a municipal access fee via cda.ve.it. Overnight hotel guests are typically exempt (still register online).',
+      verify: true,
+    },
+  ],
+}

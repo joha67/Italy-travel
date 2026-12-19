@@ -1,0 +1,316 @@
+import { IMG } from '../images'
+
+export const bologna = {
+  slug: 'bologna',
+  name: 'Bologna',
+  region: 'Emilia-Romagna',
+  coordinates: [44.4949, 11.3426],
+  heroImage: IMG.bologna_hero,
+  tagline: 'Italy’s culinary capital of terracotta porticoes, medieval towers, and handmade pasta.',
+  shortDescription:
+    'Nicknamed "La Dotta, La Grassa, La Rossa" (The Learned, The Fat, The Red), Bologna delights travelers with Europe’s oldest university, 62 km of UNESCO porticoes, and unforgettable tagliatelle al ragù.',
+  categories: ['Food', 'History', 'Art & Culture', 'Budget Friendly'],
+  highlights: ['Two Towers', 'Handmade Pasta', 'UNESCO Porticoes'],
+  bestTimeToVisit: 'April–June & September–November (ideal walking weather & food festivals)',
+  recommendedDays: '2–3 Days',
+  airportCode: 'BLQ',
+  localTip:
+    'Bologna’s covered porticoes protect you from both intense summer sun and rainy afternoons—making it one of Italy’s best year-round walking cities.',
+  historicalFacts: [
+    'Founded in 1088, the University of Bologna is the oldest continuously operating university in the Western world.',
+    'Bologna preserves roughly 62 kilometers (nearly 40 miles) of ornate arched porticoes—recognized by UNESCO as a World Heritage Site.',
+    'In the 12th–13th centuries, wealthy rival families erected more than 100 stone towers across the skyline; about 20 still remain today.',
+    'Never order "spaghetti bolognese" in Bologna—the authentic dish is fresh egg "tagliatelle al ragù," served alongside tortellini in brodo and mortadella.',
+  ],
+  whyVisit: [
+    'Feast in the heart of Emilia-Romagna, home to Parmigiano Reggiano, balsamic vinegar, prosciutto, and mortadella.',
+    'Explore Piazza Maggiore, leaning medieval towers, and the historic Anatomical Theater of Archiginnasio.',
+    'Walk up the world’s longest covered arcade to the hilltop Sanctuary of San Luca.',
+    'Use Bologna’s central rail hub to reach Florence (38 min), Venice (1 hr 30 min), and Milan (1 hr).',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 40, food: 25, transportation: 5, attractions: 10, activities: 15, shopping: 10, total: 105 },
+    standard: { accommodation: 120, food: 55, transportation: 10, attractions: 20, activities: 40, shopping: 25, total: 270 },
+    luxury: { accommodation: 390, food: 140, transportation: 50, attractions: 35, activities: 135, shopping: 110, total: 860 },
+  },
+  attractions: [
+    {
+      name: 'Two Towers (Asinelli & Garisenda)',
+      category: 'Medieval Landmark',
+      location: 'Piazza di Porta Ravegnana',
+      description:
+        'Bologna’s iconic leaning twin brick towers soaring dramatically above the medieval crossroads of the historic center.',
+      historicalFact:
+        'The taller Asinelli Tower stands 97.2 meters high; note that conservation work periodically restricts climbs—verify current access status online before visiting.',
+      priceLabel: 'Free exterior (check climb)',
+      priceValue: 5,
+      duration: '30–60 min',
+      officialUrl: 'https://www.bolognawelcome.com/en',
+      image: IMG.two_towers,
+    },
+    {
+      name: 'Piazza Maggiore & Basilica di San Petronio',
+      category: 'Square & Basilica',
+      location: 'Piazza Maggiore',
+      description:
+        'Bologna’s warm terracotta main square dominated by the colossal unfinished facade of San Petronio, one of the largest brick churches in Europe.',
+      historicalFact:
+        'Inside San Petronio lies the world’s longest indoor astronomical meridian line (66.8 m), designed by Cassini in 1655 to track the sun’s yearly path.',
+      priceLabel: 'Free basilica (chapel est. €5)',
+      priceValue: 0,
+      duration: '1 hr',
+      officialUrl: 'https://www.basilicadisanpetronio.org/en/',
+      image: IMG.piazza_maggiore,
+    },
+    {
+      name: 'Archiginnasio & Anatomical Theater',
+      category: 'Historic University',
+      location: 'Piazza Galvani, 1',
+      description:
+        'The 16th-century former seat of the University of Bologna, painted with over 6,000 student coats of arms and housing a carved spruce wood anatomy theater.',
+      historicalFact:
+        'Medical students sat in concentric wooden tiers watching dissections illuminated by candles—rebuilt faithfully using original wood fragments after WWII.',
+      priceLabel: 'Est. €3 (theater)',
+      priceValue: 3,
+      duration: '45–60 min',
+      officialUrl: 'https://www.archiginnasio.it/',
+      image: IMG.archiginnasio,
+    },
+    {
+      name: 'Sanctuary of the Madonna di San Luca',
+      category: 'Hilltop Sanctuary',
+      location: 'Via di San Luca, 36',
+      description:
+        'A rosy hilltop basilica overlooking Emilia-Romagna, connected to the city center by a staggering 3.8-kilometer arcade of 666 arches.',
+      historicalFact:
+        'The number 666 arches symbolically represents the serpent crushed under the protection of the Madonna perched at the summit.',
+      priceLabel: 'Free (terrace est. €5)',
+      priceValue: 0,
+      duration: '2–3 hrs (walk)',
+      officialUrl: 'https://www.santuariodisanluca.it/',
+      image: IMG.sanctuary_luca,
+    },
+    {
+      name: 'Porticoes of Bologna (UNESCO)',
+      category: 'Architectural Heritage',
+      location: 'Throughout Centro Storico',
+      description:
+        'Kilometers of vaulted brick, stone, and wooden arcades lined with bookshops, historic cafés, gelaterias, and artisan delicatessens.',
+      historicalFact:
+        'Medieval laws actually required homeowners to build upper floors extending outward over public walkways to shelter expanding university student crowds.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '1–2 hrs',
+      officialUrl: 'https://www.bolognawelcome.com/en',
+      image: IMG.bologna_porticoes,
+    },
+    {
+      name: 'Fountain of Neptune (Fontana del Nettuno)',
+      category: 'Landmark',
+      location: 'Piazza del Nettuno',
+      description:
+        'A dramatic 16th-century bronze centerpiece sculpted by Giambologna celebrating civic strength and Renaissance craftsmanship.',
+      historicalFact:
+        'The fountain’s sleek trident silhouette famously inspired the logo of luxury Italian carmaker Maserati, founded in Bologna in 1914.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '20 min',
+      officialUrl: 'https://www.bolognawelcome.com/en',
+      image: IMG.fountain_neptune,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Osteria dell’Orsa',
+      location: 'Via Mentana, 1',
+      cuisine: 'Classic Bolognese Osteria',
+      priceCategory: '€',
+      avgMealPrice: 18,
+      description:
+        'Bustling, beloved university-quarter tavern serving hearty handmade tagliatelle, crescentine breads, and local red wine at wallet-friendly prices.',
+      mustTry: 'Tagliatelle al ragù & tigelle with mortadella',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Trattoria Anna Maria',
+      location: 'Via Belle Arti, 17/a',
+      cuisine: 'Traditional Emilian',
+      priceCategory: '€€',
+      avgMealPrice: 36,
+      description:
+        'Old-school dining room decorated with framed celebrity photos where pasta masters craft silky tortellini and lasagna daily.',
+      mustTry: 'Tortellini in brodo & Lasagna verde',
+      image: IMG.tortellini,
+    },
+    {
+      name: 'Sfoglia Rina',
+      location: 'Via Castiglione, 5/b',
+      cuisine: 'Fresh Pasta Shop & Lunch Bar',
+      priceCategory: '€',
+      avgMealPrice: 15,
+      description:
+        'Part pasta workshop, part lively lunch counter where golden handmade egg pasta is cooked to order alongside weekly seasonal specials.',
+      mustTry: 'Tortelloni burro e salvia',
+      image: IMG.tortellini,
+    },
+    {
+      name: 'Cremeria Santo Stefano',
+      location: 'Via Santo Stefano, 70/c',
+      cuisine: 'Artisanal Gelato',
+      priceCategory: '€',
+      avgMealPrice: 6,
+      description:
+        'Refined boutique gelateria praised for velvety texture and inventive Emilia-Romagna flavors such as aged Parmigiano or salted pistachio.',
+      mustTry: 'Crema Santo Stefano & dark chocolate',
+      image: IMG.gelato,
+    },
+  ],
+  localDishes: [
+    { name: 'Tagliatelle al Ragù', desc: 'Ribbons of golden egg pasta coated in slow-simmered meat and tomato ragù.', image: IMG.pasta },
+    { name: 'Lasagna alla Bolognese', desc: 'Layers of spinach egg pasta, ragù, velvety béchamel, and Parmigiano Reggiano.', image: IMG.lasagna },
+    { name: 'Tortellini in Brodo', desc: 'Tiny hand-folded pasta rings floating in aromatic rich capon broth.', image: IMG.tortellini },
+    { name: 'Mortadella & Tigelle', desc: 'Silky fragrant Bolognese mortadella tucked inside warm griddled flatbread.', image: IMG.focaccia },
+  ],
+  hotels: [
+    {
+      name: 'Dopa Hostel',
+      tier: 'budget',
+      category: 'Design Boutique Hostel',
+      location: 'Via Irnerio, 41/a',
+      description:
+        'Cozy, stylish hostel in the lively university area with colorful murals, spotless rooms, and easy walk to the train station and towers.',
+      pricePerNight: 'Est. €35–€95',
+      bookingUrl: 'https://www.dopahostel.com/',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel Metropolitan',
+      tier: 'budget',
+      category: '4-Star Value Design Hotel',
+      location: 'Via dell’Orso, 6',
+      description:
+        'Sleek contemporary boutique hotel tucked down a quiet alley near Via Indipendenza featuring a leafy rooftop terrace bar.',
+      pricePerNight: 'Est. €110–€175',
+      bookingUrl: 'https://www.hotelmetropolitan.com/en/',
+      image: IMG.piazza_maggiore,
+    },
+    {
+      name: 'Grand Hotel Majestic "già Baglioni"',
+      tier: 'luxury',
+      category: '5-Star Historic Palace',
+      location: 'Via dell’Indipendenza, 8',
+      description:
+        'Bologna’s most prestigious 5-star landmark set in an 18th-century frescoed palazzo steps from Piazza Maggiore, with marble suites and fine dining.',
+      pricePerNight: 'Est. €450–€950+',
+      bookingUrl: 'https://grandhotelmajestic.duetorrihotels.com/en/',
+      image: IMG.hotel_luxury,
+    },
+    {
+      name: 'Palazzo Varignana Resort & Spa',
+      tier: 'luxury',
+      category: '5-Star Hillside Spa Resort',
+      location: 'Via Ca’ Masino, 611a (Hills outside Bologna)',
+      description:
+        'Panoramic estate surrounded by olive groves and vineyards offering infinity pools, thermal wellness circuits, and refined countryside villas.',
+      pricePerNight: 'Est. €360–€780+',
+      bookingUrl: 'https://www.palazzovarignana.com/en/',
+      image: IMG.hero_tuscany,
+    },
+  ],
+  transportation: [
+    { mode: 'Walking', price: 'Free', info: 'Bologna’s sheltered porticoes make nearly every landmark, market, and trattoria walkable within 20 minutes.' },
+    { mode: 'Buses (TPER)', price: '€1.50 / 75 min', info: 'Tap contactless card aboard urban buses; ideal for reaching the station or the base of the San Luca arcade.' },
+    { mode: 'Marconi Express (Airport)', price: 'Est. €12.80 one-way', info: 'Elevated monorail links Bologna Airport (BLQ) straight to Bologna Centrale rail station in ~7 minutes.' },
+    { mode: 'Trains', price: 'High-speed hub', info: 'Direct Frecciarossa & Italo trains reach Florence (~38 min), Milan (~1 hr), Venice (~1 hr 30 min), and Rome (~2 hrs 10 min).' },
+    { mode: 'Taxis', price: 'Est. €15–€22 (airport)', info: 'Licensed white taxis run cleanly between airport, rail station, and historic center via meter or Cotabo app.' },
+    { mode: 'Car Rental', price: 'Great for Food Valley', info: 'Keep cars outside the central ZTL; rent to tour Modena balsamic vinegar farms and Parmigiano dairies.' },
+  ],
+  activities: [
+    {
+      name: 'Authentic Fresh Pasta Making Class',
+      category: 'Cooking Class',
+      duration: '3 hrs',
+      description: 'Roll paper-thin sfoglia dough with a local "sfoglina" teacher and hand-fold tortellini and tagliatelle.',
+      costLabel: 'Est. €65–€95',
+      priceValue: 75,
+      image: IMG.cooking_class,
+    },
+    {
+      name: 'Parmigiano, Balsamic & Prosciutto Tour',
+      category: 'Food & Wine',
+      duration: '6–7 hrs',
+      description: 'Visit authentic Emilia-Romagna dairies, traditional Modena vinegar attics, and cured-meat cellars with tastings.',
+      costLabel: 'Est. €120–€170',
+      priceValue: 140,
+      image: IMG.tortellini,
+    },
+    {
+      name: 'Hike the 666 Arches to San Luca',
+      category: 'Adventure & Culture',
+      duration: '2–3 hrs',
+      description: 'Follow locals up the iconic covered hillside walkway to panoramic terrace views over Emilia-Romagna.',
+      costLabel: 'Free (or €12 tourist train)',
+      priceValue: 0,
+      image: IMG.sanctuary_luca,
+    },
+    {
+      name: 'Quadrilatero Historic Market Tasting Walk',
+      category: 'Guided Tour',
+      duration: '2 hrs',
+      description: 'Wander medieval food lanes bursting with hanging mortadella, fresh egg pasta, aged cheeses, and local wines.',
+      costLabel: 'Est. €45–€75',
+      priceValue: 55,
+      image: IMG.bologna_porticoes,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Parmigiano Reggiano & Traditional Balsamic',
+      description: 'Vacuum-sealed aged wheels of DOP cheese and small dark bottles of aged Modenese balsamic vinegar.',
+      priceRange: 'Est. €15–€65',
+      whereToBuy: 'Tamburini & Quadrilatero delis',
+      image: IMG.italian_olive_oil,
+    },
+    {
+      name: 'Dried Artisan Pasta & Tortellini',
+      description: 'Hand-folded fresh packs (for short trips) or bronze-die dried egg tagliatelle made with local wheat.',
+      priceRange: 'Est. €5–€18',
+      whereToBuy: 'Mercato delle Erbe & pasta shops',
+      image: IMG.tortellini,
+    },
+    {
+      name: 'Bolognese Terracotta Magnets & Prints',
+      description: 'Warm red-and-ochre illustrations of the Two Towers, porticoes, and vintage university maps.',
+      priceRange: 'Est. €5–€25',
+      whereToBuy: 'Independent bookshops under Pavaglione',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Artisanal Chocolate & Gianduja',
+      description: 'Specialty chocolates crafted by historic Bologna confectioner Majani, operating since 1796.',
+      priceRange: 'Est. €8–€28',
+      whereToBuy: 'Majani boutique (Via de’ Carbonesi)',
+      image: IMG.italian_chocolate,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Bologna Welcome Card',
+      type: 'Tourist Pass',
+      details: 'Offers museum admissions (Civic Museums, MAMbo, Archiginnasio) and optional transit/shuttle savings. Compare Easy vs Plus tiers at bolognawelcome.com.',
+      verify: true,
+    },
+    {
+      title: 'Free Major Landmarks',
+      type: 'Budget Friendly',
+      details: 'Piazza Maggiore, Basilica di San Petronio (main nave), the Porticoes, Fountain of Neptune, and San Luca Sanctuary are all free to enter.',
+      verify: true,
+    },
+    {
+      title: 'Student & University Discounts',
+      type: 'Student Offer',
+      details: 'As a vibrant university town, many civic museums and cinemas offer reduced rates with valid student ID. Verify current age limits on site.',
+      verify: true,
+    },
+  ],
+}

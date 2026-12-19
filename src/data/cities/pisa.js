@@ -1,0 +1,316 @@
+import { IMG } from '../images'
+
+export const pisa = {
+  slug: 'pisa',
+  name: 'Pisa',
+  region: 'Tuscany',
+  coordinates: [43.7228, 10.4017],
+  heroImage: IMG.pisa_hero,
+  tagline: 'A gleaming marble square of miracles, university spirit, and serene Arno riverfronts.',
+  shortDescription:
+    'Famous worldwide for its Leaning Tower, Pisa surprises lingering visitors with dazzling medieval frescoes, historic university piazzas, quiet Arno bridges, and authentic student-friendly Tuscan trattorias.',
+  categories: ['History', 'Art & Culture', 'Budget Friendly'],
+  highlights: ['Leaning Tower', 'Piazza dei Miracoli', 'Arno Riverfront'],
+  bestTimeToVisit: 'April–June & September–October (warm sunshine, breezy coast air)',
+  recommendedDays: '1–2 Days',
+  airportCode: 'PSA',
+  localTip:
+    'Walk 15 minutes south of the Leaning Tower toward Borgo Stretto and the Lungarno riverfront to discover Pisa’s real cafés, bakeries, and university vibe.',
+  historicalFacts: [
+    'Construction of the Leaning Tower began in 1173, and it started tilting almost immediately due to soft sandy soil beneath its shallow foundation.',
+    'Physicist Galileo Galilei was born in Pisa in 1564 and taught mathematics at the prestigious University of Pisa.',
+    'Piazza dei Miracoli (Square of Miracles) unites four Romanesque white marble monuments and was declared a UNESCO World Heritage Site in 1987.',
+    'Major engineering stabilization work in the 1990s reduced the tower’s lean by roughly 45 cm to keep it safe for centuries.',
+  ],
+  whyVisit: [
+    'Climb 294 spiraling marble steps inside the iconic Leaning Tower of Pisa.',
+    'Admire the world-class acoustic echo inside the Pisa Baptistery.',
+    'Explore Piazza dei Cavalieri and pastel riverside palaces along the Arno.',
+    'An effortless 1-hour train ride from Florence, ideal as a relaxed overnight or day trip.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 40, food: 22, transportation: 5, attractions: 18, activities: 10, shopping: 8, total: 103 },
+    standard: { accommodation: 115, food: 48, transportation: 10, attractions: 27, activities: 28, shopping: 20, total: 248 },
+    luxury: { accommodation: 360, food: 120, transportation: 45, attractions: 40, activities: 100, shopping: 85, total: 750 },
+  },
+  attractions: [
+    {
+      name: 'Leaning Tower of Pisa',
+      category: 'Iconic Monument',
+      location: 'Piazza del Duomo',
+      description:
+        'The freestanding Romanesque bell tower of Pisa Cathedral, leaning at an unmistakable tilt of nearly 4 degrees over manicured emerald lawns.',
+      historicalFact:
+        'Standing roughly 56 meters tall, the tower was built over nearly 200 years in three stages—each upper tier slightly curved to compensate for the tilt.',
+      priceLabel: 'Est. €20 (climb)',
+      priceValue: 20,
+      duration: '1 hr',
+      officialUrl: 'https://www.opapisa.it/en/',
+      image: IMG.leaning_tower,
+    },
+    {
+      name: 'Pisa Cathedral (Duomo di Santa Maria Assunta)',
+      category: 'Cathedral',
+      location: 'Piazza dei Miracoli',
+      description:
+        'A masterpiece of Pisan Romanesque striped marble, massive bronze doors, coffered golden ceilings, and Giovanni Pisano’s carved pulpit.',
+      historicalFact:
+        'Funded partly with spoils from the 11th-century Pisan naval victory at Palermo, its bold black-and-white marble stripes inspired Tuscan architecture.',
+      priceLabel: 'Free timed pass / Incl. w/ Tower',
+      priceValue: 0,
+      duration: '45 min',
+      officialUrl: 'https://www.opapisa.it/en/',
+      image: IMG.pisa_cathedral,
+    },
+    {
+      name: 'Baptistery of St. John',
+      category: 'Monument',
+      location: 'Piazza dei Miracoli',
+      description:
+        'The largest baptistery in Italy, showcasing Romanesque arches below, Gothic pinnacles above, and famously extraordinary acoustics inside.',
+      historicalFact:
+        'Every 30 minutes, a guard sings a few musical notes beneath the dome so visitors can hear the haunting multi-second echo reverberate overhead.',
+      priceLabel: 'Est. €7 (or €27 combo)',
+      priceValue: 7,
+      duration: '45 min',
+      officialUrl: 'https://www.opapisa.it/en/',
+      image: IMG.pisa_baptistery,
+    },
+    {
+      name: 'Camposanto Monumentale',
+      category: 'Historic Cloister',
+      location: 'Piazza dei Miracoli',
+      description:
+        'A peaceful white-marble monumental cemetery cloister displaying Roman sarcophagi and restored medieval fresco cycles.',
+      historicalFact:
+        'Legend holds that Pisan crusaders filled the central lawn with sacred soil brought back from Golgotha during the 12th century.',
+      priceLabel: 'Est. €7 (or €27 combo)',
+      priceValue: 7,
+      duration: '45 min',
+      officialUrl: 'https://www.opapisa.it/en/',
+      image: IMG.camposanto,
+    },
+    {
+      name: 'Piazza dei Cavalieri',
+      category: 'Historic Square',
+      location: 'Centro Storico',
+      description:
+        'Pisa’s majestic second square framed by the sgraffito-decorated Palazzo della Carovana, home to the elite Scuola Normale Superiore university.',
+      historicalFact:
+        'Redesigned in the 16th century by Giorgio Vasari for the Medici family, this plaza once served as the political core of medieval Pisa.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30 min',
+      officialUrl: 'https://www.turismo.pisa.it/en',
+      image: IMG.piazza_cavalieri,
+    },
+    {
+      name: 'Lungarno & Santa Maria della Spina',
+      category: 'Riverfront',
+      location: 'Lungarno Gambacorti',
+      description:
+        'Scenic riverside boulevards lined with ochre palazzi, historic bridges, and a jewel-box Gothic marble church perched directly on the riverbank.',
+      historicalFact:
+        'Santa Maria della Spina was dismantled and rebuilt a meter higher in 1871 to protect its delicate carvings from Arno River floods.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '1 hr',
+      officialUrl: 'https://www.turismo.pisa.it/en',
+      image: IMG.arno_pisa,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Osteria dei Cavalieri',
+      location: 'Via San Frediano, 16',
+      cuisine: 'Traditional Pisan',
+      priceCategory: '€€',
+      avgMealPrice: 32,
+      description:
+        'Warm wood-beamed dining room steps from Piazza dei Cavalieri offering seasonal Tuscan pasta, seafood, and excellent local wines.',
+      mustTry: 'Tagliolini with white truffle & Pisan soup',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Pizzeria Il Montino',
+      location: 'Via del Monte, 1',
+      cuisine: 'Classic Pisan Street Food',
+      priceCategory: '€',
+      avgMealPrice: 10,
+      description:
+        'Historic tiny counter loved by students since 1924, famous for thin golden chickpea-flour flatbread (cecina) baked crisp in wood ovens.',
+      mustTry: 'Cecina (torta di ceci) in focaccia',
+      image: IMG.focaccia,
+    },
+    {
+      name: 'Trattoria Sant’Omobono',
+      location: 'Piazza Sant’Omobono, 6',
+      cuisine: 'Homestyle Tuscan',
+      priceCategory: '€€',
+      avgMealPrice: 24,
+      description:
+        'Relaxed neighborhood trattoria on a lively market square serving comforting plates of pappa al pomodoro and roasted meats.',
+      mustTry: 'Pappa al pomodoro & ragù pasta',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Gelateria De’ Coltelli',
+      location: 'Lungarno Antonio Pacinotti, 23',
+      cuisine: 'Organic Artisanal Gelato',
+      priceCategory: '€',
+      avgMealPrice: 5,
+      description:
+        'Small-batch organic gelato overlooking the Arno, known for creative regional ingredients like Pisan pine nut and Sicilian pistachio.',
+      mustTry: 'Pinolo (pine nut) & dark chocolate sorbet',
+      image: IMG.gelato,
+    },
+  ],
+  localDishes: [
+    { name: 'Cecina (Torta di Ceci)', desc: 'Thin, crisp savory chickpea-flour flatbread brushed with olive oil and cracked black pepper.', image: IMG.focaccia },
+    { name: 'Zuppa alla Frantoiana', desc: 'Rustic olive-grower’s vegetable and bean soup drizzled with fresh green olive oil.', image: IMG.pasta },
+    { name: 'Torta co’ Bischeri', desc: 'Rich traditional Pisan tart filled with rice, dark chocolate, pine nuts, and candied fruit.', image: IMG.tiramisu },
+    { name: 'Artisanal Pine Nut Gelato', desc: 'Creamy scoop highlighting sweet local San Rossore pine nuts.', image: IMG.gelato },
+  ],
+  hotels: [
+    {
+      name: 'Hostel Pisa Tower',
+      tier: 'budget',
+      category: 'Backpackers Hostel',
+      location: 'Via Andrea Pisano, 22',
+      description:
+        'Friendly, spotless budget stay just a 5-minute stroll from Piazza dei Miracoli featuring garden seating, lockers, and affordable rooms.',
+      pricePerNight: 'Est. €32–€85',
+      bookingUrl: 'https://www.booking.com/searchresults.html?ss=Hostel+Pisa+Tower',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel Bologna',
+      tier: 'budget',
+      category: '4-Star Value Classic',
+      location: 'Via Giuseppe Mazzini, 57',
+      description:
+        'Well-maintained central boutique hotel halfway between Pisa Centrale station and the Arno River with warm courtyard charm.',
+      pricePerNight: 'Est. €95–€160',
+      bookingUrl: 'https://www.hotelbologna.pisa.it/en/',
+      image: IMG.arno_pisa,
+    },
+    {
+      name: 'Bagni di Pisa Palace & Thermal Spa',
+      tier: 'luxury',
+      category: '5-Star Thermal Resort',
+      location: 'Largo Shelley, 18 (San Giuliano Terme)',
+      description:
+        'Restored 18th-century Grand Duke summer palace 15 minutes from Pisa featuring natural hot thermal pools, frescoed ceilings, and Tuscan spa suites.',
+      pricePerNight: 'Est. €380–€820+',
+      bookingUrl: 'https://www.bagnidipisa.com/en/',
+      image: IMG.hotel_luxury,
+    },
+    {
+      name: 'Palazzo Cini Luxury Rooms in Pisa',
+      tier: 'luxury',
+      category: 'Luxury Boutique Suites',
+      location: 'Via Manzoni, 25',
+      description:
+        'Intimate design suites curated with historic Tuscan architecture, bespoke linens, and serene garden views near the river.',
+      pricePerNight: 'Est. €280–€550+',
+      bookingUrl: 'https://www.palazzocinipisa.com/en/',
+      image: IMG.piazza_cavalieri,
+    },
+  ],
+  transportation: [
+    { mode: 'Walking', price: 'Free', info: 'Pisa Centrale station to the Leaning Tower takes ~20–25 minutes on foot along Corso Italia and Borgo Stretto.' },
+    { mode: 'PisaMover (Airport Shuttle)', price: '€6.50 one-way', info: 'Automated rail shuttle links Pisa Airport (PSA) directly to Pisa Centrale in just ~5 minutes.' },
+    { mode: 'Buses (Autolinee Toscane)', price: '€1.70 single', info: 'LAM Rossa line zips swiftly from the train station right to the entrance of Piazza dei Miracoli.' },
+    { mode: 'Trains', price: 'Regional from €9', info: 'Direct regional trains connect Pisa to Florence (~1 hr), Lucca (~30 min), and Cinque Terre (~1 hr 15 min).' },
+    { mode: 'Taxis', price: 'Est. €10–€15', info: 'Short licensed rides from Pisa Centrale or airport to the Tower area are affordable when split across 2–4 people.' },
+    { mode: 'Car Rental', price: 'Useful for Tuscan coast', info: 'Avoid driving inside the central ZTL zone; rent at Pisa Airport if planning countryside or coastal drives.' },
+  ],
+  activities: [
+    {
+      name: 'Complete Piazza dei Miracoli Monument Tour',
+      category: 'Guided Tour',
+      duration: '2 hrs',
+      description: 'Unlock the hidden engineering and medieval symbolism behind the Leaning Tower, Cathedral, Baptistery, and Camposanto.',
+      costLabel: 'Est. €35–€60',
+      priceValue: 45,
+      image: IMG.pisa_hero,
+    },
+    {
+      name: 'Sunset Arno River & Borgo Stretto Walk',
+      category: 'Photography',
+      duration: '1.5 hrs',
+      description: 'Capture golden reflections on historic palaces and the miniature Gothic chapel of Santa Maria della Spina.',
+      costLabel: 'Free',
+      priceValue: 0,
+      image: IMG.arno_pisa,
+    },
+    {
+      name: 'Lucca Walled City Cycling Day Trip',
+      category: 'Adventure',
+      duration: 'Half day',
+      description: 'Take a 30-minute train to charming neighboring Lucca and bicycle atop its leafy 16th-century Renaissance ramparts.',
+      costLabel: 'Est. €18–€35',
+      priceValue: 25,
+      image: IMG.hero_tuscany,
+    },
+    {
+      name: 'Tuscan Olive Oil & Wine Tasting Nearby',
+      category: 'Food & Wine',
+      duration: '3 hrs',
+      description: 'Sample organic olive oils and coastal Tuscan wines at family vineyards in the Monte Pisano hills.',
+      costLabel: 'Est. €45–€80',
+      priceValue: 60,
+      image: IMG.wine_tasting,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Leaning Tower Miniature & Magnets',
+      description: 'Classic marble-finish keepsakes and watercolor prints celebrating Pisa’s gravity-defying icon.',
+      priceRange: 'Est. €4–€25',
+      whereToBuy: 'Stalls along Via Santa Maria',
+      image: IMG.leaning_tower,
+    },
+    {
+      name: 'San Rossore Pine Nuts & Local Honey',
+      description: 'Fragrant coastal pine nuts and wildflower honey harvested near Pisa’s historic nature park.',
+      priceRange: 'Est. €8–€20',
+      whereToBuy: 'Borgo Stretto delis',
+      image: IMG.italian_olive_oil,
+    },
+    {
+      name: 'Tuscan Olive Oil Soap & Ceramics',
+      description: 'Hand-decorated plates and gentle natural soaps scented with rosemary and lemon.',
+      priceRange: 'Est. €6–€35',
+      whereToBuy: 'Corso Italia artisan shops',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Small Leather Accessories',
+      description: 'Crafted wallets and coin purses tanned in the nearby Tuscan leather district of Santa Croce sull’Arno.',
+      priceRange: 'Est. €20–€75',
+      whereToBuy: 'Borgo Stretto boutiques',
+      image: IMG.leather_goods,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Opera della Primaziale Complete Ticket',
+      type: 'Combo Pass',
+      details: 'Est. €27 covers Leaning Tower, Cathedral, Baptistery, Camposanto, Opera del Duomo Museum, and Sinopie Museum. Tower climb itself has no standard child/student discount.',
+      verify: true,
+    },
+    {
+      title: 'Combined Monuments Without Tower',
+      type: 'Budget Option',
+      details: 'Visiting the Cathedral, Baptistery, Camposanto, and museums without climbing the tower costs significantly less (~€11 combo). Check opapisa.it for current tiers.',
+      verify: true,
+    },
+    {
+      title: 'Free Cathedral Entry with Any Paid Ticket',
+      type: 'Attraction Perk',
+      details: 'Every paid monument ticket in Piazza dei Miracoli includes timed entry to Pisa Cathedral (otherwise free timed passes must be picked up on site).',
+      verify: true,
+    },
+  ],
+}

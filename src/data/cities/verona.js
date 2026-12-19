@@ -1,0 +1,316 @@
+import { IMG } from '../images'
+
+export const verona = {
+  slug: 'verona',
+  name: 'Verona',
+  region: 'Veneto',
+  coordinates: [45.4384, 10.9916],
+  heroImage: IMG.verona_hero,
+  tagline: 'A poetic riverside city of Roman opera, terracotta roofs, and Shakespearean romance.',
+  shortDescription:
+    'Wrapped gracefully in a bend of the Adige River, Verona pairs an awe-inspiring 1st-century Roman amphitheater with frescoed medieval piazzas, lush Renaissance gardens, and nearby Lake Garda.',
+  categories: ['Romance', 'History', 'Art & Culture', 'Food'],
+  highlights: ['Verona Arena', 'Piazza delle Erbe', 'Castelvecchio'],
+  bestTimeToVisit: 'May–September (summer open-air opera season!) or pleasant April/October',
+  recommendedDays: '1–2 Days',
+  airportCode: 'VRN',
+  localTip:
+    'Climb up to Castel San Pietro via the short funicular just before sunset for Verona’s unforgettable panorama of terracotta roofs and Ponte Pietra.',
+  historicalFacts: [
+    'Built around 30 AD, the Verona Arena predates Rome’s Colosseum by roughly 50 years and still hosts grand open-air summer operas today.',
+    'Shakespeare set three plays in Verona, most famously "Romeo and Juliet"—making the city a global symbol of romance.',
+    'Verona’s entire historic center is a UNESCO World Heritage Site thanks to 2,000 years of seamlessly blended Roman, medieval, and Renaissance architecture.',
+    'The nearby Valpolicella hills produce Italy’s prestigious velvety red wine, Amarone della Valpolicella.',
+  ],
+  whyVisit: [
+    'Sit under the stars inside a 2,000-year-old Roman arena for a world-famous opera performance.',
+    'Stroll across arched stone bridges and frescoed medieval squares with far fewer crowds than Venice.',
+    'Explore terraced cypress gardens at Giardino Giusti overlooking the entire skyline.',
+    'Pair Verona effortlessly with day trips to Lake Garda, Venice, or Milan by high-speed rail.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 42, food: 24, transportation: 5, attractions: 14, activities: 12, shopping: 10, total: 107 },
+    standard: { accommodation: 125, food: 50, transportation: 10, attractions: 24, activities: 35, shopping: 25, total: 269 },
+    luxury: { accommodation: 420, food: 135, transportation: 50, attractions: 45, activities: 130, shopping: 100, total: 880 },
+  },
+  attractions: [
+    {
+      name: 'Verona Arena',
+      category: 'Ancient Monument',
+      location: 'Piazza Bra, 1',
+      description:
+        'A remarkably well-preserved pink-marble Roman amphitheater still welcoming up to 15,000 spectators for its legendary summer opera festival.',
+      historicalFact:
+        'Most of the Arena’s outer ring collapsed during a massive earthquake in 1117, yet the massive inner seating bowl has remained intact for two millennia.',
+      priceLabel: 'Est. €12 (daytime)',
+      priceValue: 12,
+      duration: '1 hr',
+      officialUrl: 'https://musei.comune.verona.it/',
+      image: IMG.verona_arena,
+    },
+    {
+      name: 'Piazza delle Erbe',
+      category: 'Historic Square',
+      location: 'Centro Storico',
+      description:
+        'Verona’s lively market square built directly over the ancient Roman Forum, framed by frescoed palazzi, umbrella stalls, and soaring Lamberti Tower.',
+      historicalFact:
+        'For nearly 2,000 years, this plaza has been the beating commercial heart of Verona—today buzzing with outdoor aperitivo cafés.',
+      priceLabel: 'Free (tower extra ~€6)',
+      priceValue: 0,
+      duration: '45 min',
+      officialUrl: 'https://www.visitverona.it/en',
+      image: IMG.piazza_erbe,
+    },
+    {
+      name: 'Castelvecchio & Scaliger Bridge',
+      category: 'Castle & Museum',
+      location: 'Corso Castelvecchio, 2',
+      description:
+        'A crenellated red-brick medieval fortress spanning the Adige River via a dramatic fortified stone arch bridge, housing a celebrated civic art museum.',
+      historicalFact:
+        'Architect Carlo Scarpa’s iconic 1960s museum restoration is still studied worldwide as a masterclass in blending medieval walls with modern design.',
+      priceLabel: 'Est. €9 (bridge free)',
+      priceValue: 9,
+      duration: '1.5–2 hrs',
+      officialUrl: 'https://museocastelvecchio.comune.verona.it/',
+      image: IMG.castelvecchio,
+    },
+    {
+      name: 'Ponte Pietra',
+      category: 'Ancient Bridge',
+      location: 'Adige Riverfront',
+      description:
+        'Verona’s oldest Roman arch bridge (built 100 BC) linking the historic center with the hilltop Roman Theater and Castel San Pietro viewpoint.',
+      historicalFact:
+        'After the bridge was destroyed in 1945, locals painstakingly recovered thousands of original numbered stones straight from the Adige riverbed to rebuild it.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30 min',
+      officialUrl: 'https://www.visitverona.it/en',
+      image: IMG.ponte_pietra,
+    },
+    {
+      name: "Juliet's House (Casa di Giulietta)",
+      category: 'Literary Landmark',
+      location: 'Via Cappello, 23',
+      description:
+        'A 13th-century Gothic residence featuring a famous stone balcony and bronze statue celebrating Shakespeare’s star-crossed lovers.',
+      historicalFact:
+        'Although Romeo and Juliet are fictional, the house belonged to the real Dal Cappello family—whose surname sounds much like "Capulet."',
+      priceLabel: 'Est. €6–€12 (museum)',
+      priceValue: 6,
+      duration: '30–45 min',
+      officialUrl: 'https://casadigiulietta.comune.verona.it/',
+      image: IMG.verona_hero,
+    },
+    {
+      name: 'Giardino Giusti',
+      category: 'Renaissance Garden',
+      location: 'Via Giardino Giusti, 2',
+      description:
+        'A serene 16th-century terraced garden filled with hedge mazes, towering cypress alleys, Renaissance statues, and elevated city views.',
+      historicalFact:
+        'Even Mozart and Goethe paused to admire the garden’s geometric beauty and fragrant lemon groves during their travels through Italy.',
+      priceLabel: 'Est. €10–€12',
+      priceValue: 12,
+      duration: '1–1.5 hrs',
+      officialUrl: 'https://giardinogiusti.com/en/',
+      image: IMG.giardino_giusti,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Osteria al Duca',
+      location: 'Via Arche Scaligere, 2',
+      cuisine: 'Traditional Veronese',
+      priceCategory: '€€',
+      avgMealPrice: 28,
+      description:
+        'Cozy wood-panelled osteria tucked into a medieval courtyard serving generous plates of comforting Veneto pasta and braised stews.',
+      mustTry: 'Bigoli al ragù d’anatra & risotto all’Amarone',
+      image: IMG.risotto,
+    },
+    {
+      name: 'Antica Bottega del Vino',
+      location: 'Via Scudo di Francia, 3',
+      cuisine: 'Historic Wine Bar & Veneto',
+      priceCategory: '€€€',
+      avgMealPrice: 52,
+      description:
+        'One of Italy’s most storied wine cellars operating since 1890, offering thousands of vintage bottles paired with refined Veronese plates.',
+      mustTry: 'Risotto all’Amarone & boiled meats',
+      image: IMG.risotto,
+    },
+    {
+      name: 'Pasticceria Cordioli / Flego',
+      location: 'Corso Porta Borsari, 9',
+      cuisine: 'Artisanal Bakery & Café',
+      priceCategory: '€',
+      avgMealPrice: 7,
+      description:
+        'Charming café along Verona’s Roman street serving golden pastries, seasonal Pandoro cakes, and smooth Italian espresso.',
+      mustTry: 'Pandoro slice & cappuccino',
+      image: IMG.espresso,
+    },
+    {
+      name: 'La Bottega della Gina',
+      location: 'Via Amanti, 2c',
+      cuisine: 'Fresh Handmade Tortellini',
+      priceCategory: '€',
+      avgMealPrice: 14,
+      description:
+        'Bright casual pasta kitchen specializing in delicate hand-folded Valeggio-style tortellini served quickly with sage butter or ragù.',
+      mustTry: 'Tortellini di Valeggio with butter & sage',
+      image: IMG.tortellini,
+    },
+  ],
+  localDishes: [
+    { name: 'Risotto all’Amarone', desc: 'Velvety Carnaroli risotto simmered in deep ruby Valpolicella Amarone wine.', image: IMG.risotto },
+    { name: 'Tortellini di Valeggio', desc: 'Paper-thin silky pasta parcels nicknamed "love knots," tossed in golden sage butter.', image: IMG.tortellini },
+    { name: 'Pandoro di Verona', desc: 'Star-shaped golden buttery sweet bread dusted in vanilla sugar — born in Verona.', image: IMG.espresso },
+    { name: 'Bigoli Pasta', desc: 'Thick rustic whole-wheat extruded strands coated in savory duck or sardine sauces.', image: IMG.pasta },
+  ],
+  hotels: [
+    {
+      name: 'The Hostello Verona',
+      tier: 'budget',
+      category: 'Boutique Hostel',
+      location: 'Via Venti Settembre, 80',
+      description:
+        'Artistic, cozy hostel set in a bright historic building in Veronetta with shared lounge, garden terrace, and easy walk across the river.',
+      pricePerNight: 'Est. €35–€90',
+      bookingUrl: 'https://www.thehostello.com/',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel Giulietta e Romeo',
+      tier: 'budget',
+      category: '3-Star Central Hotel',
+      location: 'Vicolo Tre Marchetti, 3',
+      description:
+        'Peaceful cobblestone side-street gem just 50 meters from the Verona Arena, balancing classic warmth with unbeatable walkability.',
+      pricePerNight: 'Est. €120–€195',
+      bookingUrl: 'https://www.giuliettaeromeo.com/en/',
+      image: IMG.piazza_erbe,
+    },
+    {
+      name: 'Hotel Due Torri',
+      tier: 'luxury',
+      category: '5-Star Historic Hotel',
+      location: 'Piazza Sant’Anastasia, 4',
+      description:
+        'Opulent 14th-century palazzo hosting royalty and opera stars for centuries, adorned with period antiques and a panoramic rooftop lounge.',
+      pricePerNight: 'Est. €420–€850+',
+      bookingUrl: 'https://www.hotelduetorri.com/en/',
+      image: IMG.hotel_luxury,
+    },
+    {
+      name: 'Vista Palazzo Verona',
+      tier: 'luxury',
+      category: '5-Star Boutique & Spa',
+      location: 'Corticella Leoni, 3',
+      description:
+        'Verona’s ultra-refined contemporary luxury suite hotel with private wellness spa, serene indoor pool, and rooftop views over the domes.',
+      pricePerNight: 'Est. €520–€1,100+',
+      bookingUrl: 'https://verona.vistapalazzo.com/en/',
+      image: IMG.verona_hero,
+    },
+  ],
+  transportation: [
+    { mode: 'Walking', price: 'Free', info: 'Verona’s historic loop is delightfully compact—walk from the Arena to Ponte Pietra in ~15 minutes.' },
+    { mode: 'Buses (ATV)', price: '€1.50–€2.00', info: 'Frequent city buses link Verona Porta Nuova rail station with Piazza Bra (10-min ride).' },
+    { mode: 'Funicular (Castel San Pietro)', price: 'Est. €2–€3', info: 'Swift scenic cable car climbing directly to Verona’s best sunset terrace overlooking the Adige bend.' },
+    { mode: 'Trains', price: 'Regional from €4–€12', info: 'High-speed trains connect Verona Porta Nuova to Venice (~1 hr 15 min), Milan (~1 hr 15 min), and Lake Garda (~20 min).' },
+    { mode: 'Taxis', price: 'Est. €12–€18 (station)', info: 'Metered licensed taxis wait outside Porta Nuova and Piazza Bra; airport rides run ~€25–€30.' },
+    { mode: 'Car Rental', price: 'Ideal for wine hills', info: 'Avoid driving inside the ZTL center. Rent for scenic loops around Lake Garda or Valpolicella vineyards.' },
+  ],
+  activities: [
+    {
+      name: 'Summer Opera Night at Verona Arena',
+      category: 'Cultural Experience',
+      duration: '3 hrs',
+      description: 'Light a traditional tiny candle as twilight falls and listen to Verdi or Puccini echo across ancient Roman marble.',
+      costLabel: 'Est. €30–€220',
+      priceValue: 65,
+      image: IMG.verona_arena,
+    },
+    {
+      name: 'Valpolicella Amarone Wine Tour',
+      category: 'Food & Wine',
+      duration: '4 hrs',
+      description: 'Visit family stone cellars north of Verona to taste Ripasso and velvety Amarone straight from oak barrels.',
+      costLabel: 'Est. €55–€95',
+      priceValue: 75,
+      image: IMG.wine_tasting,
+    },
+    {
+      name: 'Lake Garda & Sirmione Peninsula Day Trip',
+      category: 'Boat & Nature',
+      duration: 'Full day',
+      description: 'Just 30 minutes away, stroll lakeside castles, swim in clear turquoise water, and ride scenic ferries.',
+      costLabel: 'Est. €25–€60',
+      priceValue: 35,
+      image: IMG.boat_amalfi,
+    },
+    {
+      name: 'Verona Roman & Medieval Walking Tour',
+      category: 'Guided Tour',
+      duration: '2 hrs',
+      description: 'Uncover Roman city gates, Scaliger Gothic tombs, and hidden courtyards along the winding Adige.',
+      costLabel: 'Est. €25–€45',
+      priceValue: 30,
+      image: IMG.castelvecchio,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Valpolicella & Amarone Wine',
+      description: 'A bottle of Verona’s signature rich red wine, safely packed in protective sleeves for travel.',
+      priceRange: 'Est. €14–€65',
+      whereToBuy: 'Antica Bottega del Vino & enotecas',
+      image: IMG.wine_tasting,
+    },
+    {
+      name: 'Veronese Pandoro & Baci di Giulietta',
+      description: 'Classic soft star-shaped Pandoro or almond-hazelnut sandwich biscuits inspired by Romeo & Juliet.',
+      priceRange: 'Est. €8–€22',
+      whereToBuy: 'Historic pasticcerie',
+      image: IMG.espresso,
+    },
+    {
+      name: 'Hand-Embroidered Keepsakes & Magnets',
+      description: 'Personalized stitched linens, heart charms, and watercolor sketches of Ponte Pietra and the Arena.',
+      priceRange: 'Est. €5–€30',
+      whereToBuy: 'Piazza delle Erbe stalls',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Local Veneto Olive Oil',
+      description: 'Delicate golden extra virgin olive oil pressed from lakeside groves along Lake Garda.',
+      priceRange: 'Est. €12–€26',
+      whereToBuy: 'Corso Porta Borsari gourmet shops',
+      image: IMG.italian_olive_oil,
+    },
+  ],
+  discounts: [
+    {
+      title: 'VeronaCard (24h / 48h)',
+      type: 'Tourist Pass',
+      details: 'Includes ATV urban buses plus entry/priority access to Verona Arena, Juliet’s House, Castelvecchio, Torre dei Lamberti, and civic churches. Check exact 2026 rate at visitverona.it.',
+      verify: true,
+    },
+    {
+      title: 'Civic Museum First Sunday Reductions',
+      type: 'Seasonal Offer',
+      details: 'Between autumn and spring, Verona civic museums have historically offered €1 entry on the first Sunday of the month. Verify current dates before visiting.',
+      verify: true,
+    },
+    {
+      title: 'Arena Opera Unnumbered Stone Steps',
+      type: 'Budget Cultural Tip',
+      details: 'Unnumbered upper-tier stone seats (gradinata) are the most affordable way to experience opera in the Arena—bring a cushion!',
+      verify: true,
+    },
+  ],
+}

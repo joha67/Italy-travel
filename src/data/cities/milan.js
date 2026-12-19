@@ -1,0 +1,322 @@
+import { IMG } from '../images'
+
+export const milan = {
+  slug: 'milan',
+  name: 'Milan',
+  region: 'Lombardy',
+  coordinates: [45.4642, 9.19],
+  heroImage: IMG.milan_hero,
+  tagline: 'Italy’s sleek capital of Gothic spires, high fashion, design, and aperitivo culture.',
+  shortDescription:
+    'Polished and energetic, Milan fuses dazzling white marble architecture and Leonardo da Vinci’s masterpiece with global fashion avenues, golden risotto, and sunset canal evenings.',
+  categories: ['City Life', 'Art & Culture', 'Shopping', 'Food'],
+  highlights: ['Milan Duomo', 'The Last Supper', 'Navigli Canals'],
+  bestTimeToVisit: 'April–June & September–November (ideal for design week, terraces & mild air)',
+  recommendedDays: '2–3 Days',
+  airportCode: 'MXP / LIN / BGY',
+  localTip:
+    'Book Leonardo da Vinci’s Last Supper tickets 2–3 months in advance on the official site—only small groups are admitted every 15 minutes.',
+  historicalFacts: [
+    'Milan Cathedral (Duomo) took nearly six centuries to complete (1386–1965) and is decorated with over 3,400 statues and 135 spires.',
+    'Galleria Vittorio Emanuele II (opened 1867) is one of the world’s oldest enclosed glass-and-iron shopping malls.',
+    'Milan’s historic Navigli canals were partly improved using lock designs attributed to Leonardo da Vinci to transport marble for the Duomo.',
+    'The "golden" Risotto alla Milanese gets its iconic hue and aroma from saffron threads paired with rich bone-marrow broth.',
+  ],
+  whyVisit: [
+    'Walk directly among Gothic pinnacles across the dramatic rooftop terraces of the Duomo.',
+    'Stand in awe before Leonardo da Vinci’s original mural of The Last Supper.',
+    'Browse world-famous Italian fashion houses inside the Quadrilatero della Moda.',
+    'Sip a classic evening aperitivo overlooking twinkling canals in the Navigli district.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 52, food: 28, transportation: 8, attractions: 18, activities: 15, shopping: 20, total: 141 },
+    standard: { accommodation: 165, food: 65, transportation: 12, attractions: 30, activities: 40, shopping: 45, total: 357 },
+    luxury: { accommodation: 550, food: 165, transportation: 65, attractions: 50, activities: 140, shopping: 250, total: 1220 },
+  },
+  attractions: [
+    {
+      name: 'Duomo di Milano & Rooftop Terraces',
+      category: 'Cathedral',
+      location: 'Piazza del Duomo',
+      description:
+        'An awe-inspiring white-and-pink marble Gothic cathedral with walkable rooftop terraces offering views as far as the Alps on crisp days.',
+      historicalFact:
+        'Atop the highest spire gleams the "Madonnina," a 4.16-meter gilded copper statue installed in 1774 that historically watched over Milan’s skyline.',
+      priceLabel: 'Est. €10–€26',
+      priceValue: 20,
+      duration: '1.5–2 hrs',
+      officialUrl: 'https://www.duomomilano.it/en/',
+      image: IMG.milan_duomo,
+    },
+    {
+      name: 'Galleria Vittorio Emanuele II',
+      category: 'Historic Arcade',
+      location: 'Piazza del Duomo',
+      description:
+        'Opulent 19th-century vaulted glass arcade linking Piazza del Duomo with Teatro alla Scala, filled with mosaic floors, grand cafés, and couture boutiques.',
+      historicalFact:
+        'Local superstition invites visitors to spin three times on their heel atop the mosaic bull’s emblem on the arcade floor for good luck.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30–45 min',
+      officialUrl: 'https://www.yesmilano.it/en',
+      image: IMG.galleria_vittorio,
+    },
+    {
+      name: 'Santa Maria delle Grazie (The Last Supper)',
+      category: 'UNESCO Site',
+      location: 'Piazza di Santa Maria delle Grazie, 2',
+      description:
+        'A tranquil Renaissance convent refectory preserving Leonardo da Vinci’s iconic late-15th-century mural, Cenacolo Vinciano.',
+      historicalFact:
+        'Because Leonardo painted experimentally on dry plaster rather than traditional wet fresco, the mural began flaking within decades—making careful climate-controlled preservation essential.',
+      priceLabel: 'Est. €15',
+      priceValue: 15,
+      duration: '45–60 min',
+      officialUrl: 'https://cenacolovinciano.org/en/',
+      image: IMG.santa_maria_grazie,
+    },
+    {
+      name: 'Sforza Castle (Castello Sforzesco)',
+      category: 'Castle & Museums',
+      location: 'Piazza Castello',
+      description:
+        'A colossal red-brick Renaissance fortress surrounded by leafy Parco Sempione, housing multiple art museums including Michelangelo’s final sculpture.',
+      historicalFact:
+        'Once one of Europe’s largest citadels, the castle houses Michelangelo’s poignant unfinished "Rondanini Pietà."',
+      priceLabel: 'Free courtyard / Est. €5 museums',
+      priceValue: 5,
+      duration: '1.5–2 hrs',
+      officialUrl: 'https://www.milanocastello.it/en',
+      image: IMG.sforza_castle,
+    },
+    {
+      name: 'Navigli Canals District',
+      category: 'Neighborhood',
+      location: 'Alzaia Naviglio Grande',
+      description:
+        'Lively waterside neighborhood famous for evening aperitivo terraces, independent vintage shops, galleries, and weekend antique markets.',
+      historicalFact:
+        'For centuries, barges carried heavy Candoglia marble down these waterways directly toward the construction site of the Duomo.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '2 hrs',
+      officialUrl: 'https://www.yesmilano.it/en',
+      image: IMG.navigli,
+    },
+    {
+      name: 'Teatro alla Scala',
+      category: 'Opera House',
+      location: 'Via Filodrammatici, 2',
+      description:
+        'One of the world’s most prestigious opera houses, featuring velvet-lined gilded tiers, a rich museum, and centuries of musical premieres.',
+      historicalFact:
+        'Opened in 1778, La Scala hosted legendary premieres by Giuseppe Verdi, Giacomo Puccini, and Vincenzo Bellini.',
+      priceLabel: 'Est. €12 (museum)',
+      priceValue: 12,
+      duration: '1 hr',
+      officialUrl: 'https://www.teatroallascala.org/en/index.html',
+      image: IMG.teatro_scala,
+    },
+  ],
+  restaurants: [
+    {
+      name: 'Trattoria Trippa',
+      location: 'Via Giorgio Vasari, 1 (Porta Romana)',
+      cuisine: 'Modern Lombard Trattoria',
+      priceCategory: '€€',
+      avgMealPrice: 45,
+      description:
+        'Beloved casual hotspot known for playful, deeply flavorful regional cooking and seasonal plates. Book weeks ahead online.',
+      mustTry: 'Vitello tonnato & seasonal risotto',
+      image: IMG.risotto,
+    },
+    {
+      name: 'Luini Panzerotti',
+      location: 'Via Santa Radegonda, 16 (Duomo)',
+      cuisine: 'Classic Street Food',
+      priceCategory: '€',
+      avgMealPrice: 8,
+      description:
+        'A Milan institution since 1888 serving piping hot fried or baked dough pockets stuffed with mozzarella and tomato.',
+      mustTry: 'Classic fried tomato & mozzarella panzerotto',
+      image: IMG.pizza,
+    },
+    {
+      name: 'Ratanà',
+      location: 'Via Gaetano de Castillia, 28 (Isola)',
+      cuisine: 'Contemporary Milanese',
+      priceCategory: '€€€',
+      avgMealPrice: 58,
+      description:
+        'Set inside a leafy Art Nouveau villa next to modern skyscrapers, serving refined takes on Milan’s heritage recipes.',
+      mustTry: 'Risotto alla Milanese with ossobuco',
+      image: IMG.risotto,
+    },
+    {
+      name: 'Pasticceria Marchesi 1824',
+      location: 'Via Santa Maria alla Porta, 11a',
+      cuisine: 'Historic Café & Pastry',
+      priceCategory: '€€',
+      avgMealPrice: 14,
+      description:
+        'One of Milan’s oldest pastry houses, celebrated for morning espresso at the marble bar, pistachio brioche, and festive panettone.',
+      mustTry: 'Espresso, cannoncino & panettone',
+      image: IMG.espresso,
+    },
+  ],
+  localDishes: [
+    { name: 'Risotto alla Milanese', desc: 'Creamy golden Carnaroli rice scented with saffron and finished with butter and aged cheese.', image: IMG.risotto },
+    { name: 'Cotoletta alla Milanese', desc: 'Thin veal cutlet fried golden in clarified butter until delicately crisp.', image: IMG.focaccia },
+    { name: 'Panettone', desc: 'Milan’s iconic airy, domed sweet bread dotted with candied citrus and raisins.', image: IMG.espresso },
+    { name: 'Aperitivo Spritz', desc: 'Early evening cocktail ritual paired with olives, focaccia, and gourmet snacks.', image: IMG.venice_cicchetti },
+  ],
+  hotels: [
+    {
+      name: 'Ostello Bello Milano Centrale',
+      tier: 'budget',
+      category: 'Award-Winning Hostel',
+      location: 'Via Roberto Lepetit, 33',
+      description:
+        'Friendly, lively hostel steps from Milano Centrale with rooftop hammocks, communal kitchen, bright dorms, and comfortable private rooms.',
+      pricePerNight: 'Est. €45–€120',
+      bookingUrl: 'https://ostellobello.com/en/hostels/milano-centrale/',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Hotel Spadari al Duomo',
+      tier: 'budget',
+      category: 'Value Boutique (Central)',
+      location: 'Via Spadari, 11',
+      description:
+        'Art-filled boutique stay just 3 minutes from the Duomo, combining clean Italian design with warm hospitality and central walkability.',
+      pricePerNight: 'Est. €150–€240',
+      bookingUrl: 'https://www.spadarihotel.com/en/',
+      image: IMG.galleria_vittorio,
+    },
+    {
+      name: 'Grand Hotel et de Milan',
+      tier: 'luxury',
+      category: '5-Star Historic Landmark',
+      location: 'Via Alessandro Manzoni, 29',
+      description:
+        'Storied 19th-century residence once favored by composer Giuseppe Verdi, positioned right beside La Scala and the fashion quadrangle.',
+      pricePerNight: 'Est. €550–€1,100+',
+      bookingUrl: 'https://www.grandhoteletdemilan.it/en/',
+      image: IMG.grand_hotel_milano,
+    },
+    {
+      name: 'Palazzo Parigi Hotel & Grand Spa',
+      tier: 'luxury',
+      category: '5-Star Grand Hotel',
+      location: 'Corso di Porta Nuova, 1 (Brera)',
+      description:
+        'Sunlit marble lobbies, private terrace suites, a tranquil secret garden, and one of Milan’s most serene luxury spas in chic Brera.',
+      pricePerNight: 'Est. €700–€1,450+',
+      bookingUrl: 'https://www.palazzoparigi.com/en/',
+      image: IMG.hotel_luxury,
+    },
+  ],
+  transportation: [
+    { mode: 'Metro (ATM)', price: '€2.20 / 90 min', info: 'Five fast modern lines (M1–M5) connect Duomo, Navigli, Centrale, San Siro, and Linate Airport seamlessly.' },
+    { mode: 'Trams & Buses', price: '€2.20 / 90 min', info: 'Historic wooden 1928 streetcars (like Line 1) share the same ATM ticket and offer a charming sightseeing loop.' },
+    { mode: 'Trains (Airport)', price: '€13 Malpensa Express', info: 'Connects Malpensa Airport (MXP) directly to Milano Centrale or Cadorna station in ~40–50 minutes.' },
+    { mode: 'Taxis', price: 'Est. €110 fixed (MXP)', info: 'Metered within the city; fixed regulated fares link Malpensa Airport to central Milan. Also accessible via FreeNow/ItTaxi apps.' },
+    { mode: 'Car Rental', price: 'Not needed in center', info: 'Milan enforces Area C congestion charges and ZTL zones. Only rent when driving north to Lake Como or the Alps.' },
+    { mode: 'Walking', price: 'Free', info: 'The core triangle of Duomo, Brera, Castello Sforzesco, and Via Monte Napoleone is flat and easy to explore on foot.' },
+  ],
+  activities: [
+    {
+      name: 'Luxury & Vintage Shopping in Quadrilatero',
+      category: 'Shopping',
+      duration: '2–3 hrs',
+      description: 'Window-shop Italian haute couture along Via Monte Napoleone or browse chic independent studios in Brera.',
+      costLabel: 'Free to browse',
+      priceValue: 0,
+      image: IMG.shopping_milan,
+    },
+    {
+      name: 'Navigli Sunset Aperitivo Canal Walk',
+      category: 'Food & Culture',
+      duration: '2 hrs',
+      description: 'Experience Milan’s signature evening ritual along the illuminated waterways of Naviglio Grande.',
+      costLabel: 'Est. €15–€30',
+      priceValue: 20,
+      image: IMG.navigli,
+    },
+    {
+      name: 'Lake Como Scenic Day Trip by Train',
+      category: 'Nature & Boat',
+      duration: 'Full day',
+      description: 'Catch a 40-minute train north to Como or Varenna and explore historic lakeside villas by public ferry.',
+      costLabel: 'Est. €25–€65',
+      priceValue: 40,
+      image: IMG.boat_amalfi,
+    },
+    {
+      name: 'Backstage & Opera Museum at La Scala',
+      category: 'Cultural Experience',
+      duration: '1.5 hrs',
+      description: 'Discover centuries of costumes, instruments, and grand theater architecture inside Italy’s iconic opera house.',
+      costLabel: 'Est. €12–€35',
+      priceValue: 18,
+      image: IMG.teatro_scala,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Artisanal Milanese Panettone',
+      description: 'Gift-boxed naturally leavened sweet bread from heritage bakeries—available year-round in specialty pastry shops.',
+      priceRange: 'Est. €20–€45',
+      whereToBuy: 'Marchesi, Cova & Peck',
+      image: IMG.espresso,
+    },
+    {
+      name: 'Italian Silk Scarves & Fashion Accessories',
+      description: 'Fine Como silk scarves, ties, and minimalist leather cardholders designed in Italy’s fashion capital.',
+      priceRange: 'Est. €35–€180+',
+      whereToBuy: 'Brera boutiques & Galleria side streets',
+      image: IMG.shopping_milan,
+    },
+    {
+      name: 'Design Objects & Homeware',
+      description: 'Sleek Italian stationery, espresso cups, and iconic industrial design pieces inspired by Salone del Mobile.',
+      priceRange: 'Est. €15–€90',
+      whereToBuy: 'Triennale Design Shop & Brera',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Saffron & Carnaroli Rice Kit',
+      description: 'Authentic Lombardy rice paired with pure saffron threads to recreate golden Risotto alla Milanese at home.',
+      priceRange: 'Est. €8–€22',
+      whereToBuy: 'Peck & gourmet food halls',
+      image: IMG.risotto,
+    },
+  ],
+  discounts: [
+    {
+      title: 'YesMilano City Pass (3-Day All-Inclusive)',
+      type: 'Tourist Pass',
+      details: 'Est. €90 for 3 days including ATM public transport (Mi1–Mi3), Duomo terraces & museum, Sforza Castle, and Leonardo Science Museum. Verify inclusions online.',
+      verify: true,
+    },
+    {
+      title: 'MilanoCard (Transit Focus)',
+      type: 'Transit Pass',
+      details: 'Est. €15 (1-day), €25 (2-day), €30 (3-day) focused on ATM urban transport and select partner discounts.',
+      verify: true,
+    },
+    {
+      title: 'ATM Multi-Day Transit Tickets',
+      type: 'Transit Offer',
+      details: '24h (~€7.60) and 72h (~€15.50) standard urban passes are often the best budget option if visiting only select museums.',
+      verify: true,
+    },
+    {
+      title: 'Student & First Sunday State Museum Rates',
+      type: 'Student / Public Offer',
+      details: 'Pinacoteca di Brera and Last Supper participate in state museum reductions for eligible EU youths and free first Sundays (booking still needed for Last Supper).',
+      verify: true,
+    },
+  ],
+}

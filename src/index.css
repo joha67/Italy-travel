@@ -1,0 +1,193 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --color-italy-green: #1D5C3F;
+  --color-italy-green-dark: #14432D;
+  --color-italy-green-light: #E8F2EC;
+  --color-italy-red: #B9382C;
+  --color-italy-red-dark: #92281E;
+  --color-italy-red-light: #FBECE9;
+  --color-italy-beige: #F6F0E5;
+  --color-italy-cream: #FBF8F3;
+  --color-italy-sand: #E7DCC8;
+  --color-italy-gold: #C28E36;
+  --color-italy-ink: #1E1D1B;
+  --color-italy-muted: #5C574F;
+
+  --font-serif: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-italy-cream);
+    color: var(--color-italy-ink);
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F0E5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9BBA2;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A9987B;
+}
+
+/* Smooth keyframes */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s ease-out both;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.25s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Subtle Italian tricolor divider */
+.tricolor-bar {
+  background: linear-gradient(
+    90deg,
+    #1D5C3F 0%,
+    #1D5C3F 33.33%,
+    #FFFFFF 33.33%,
+    #FFFFFF 66.66%,
+    #B9382C 66.66%,
+    #B9382C 100%
+  );
+}
+
+/* Custom Leaflet map polish */
+.leaflet-container {
+  font-family: var(--font-sans) !important;
+  z-index: 10;
+  background: #e9e4d8;
+}
+
+.italy-marker-pin {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: #1D5C3F;
+  color: #fff;
+  border: 3px solid #fff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.26);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  font-weight: 700;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.italy-marker-pin:hover,
+.italy-marker-pin.is-active {
+  background: #B9382C;
+  transform: scale(1.18);
+}
+
+.italy-popup .leaflet-popup-content-wrapper {
+  border-radius: 16px;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(30, 29, 27, 0.2);
+}
+
+.italy-popup .leaflet-popup-content {
+  margin: 0;
+  width: 260px !important;
+}
+
+.italy-popup .leaflet-popup-close-button {
+  color: #fff !important;
+  background: rgba(0, 0, 0, 0.45) !important;
+  border-radius: 9999px;
+  width: 24px !important;
+  height: 24px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  top: 8px !important;
+  right: 8px !important;
+  padding: 0 !important;
+  line-height: 1 !important;
+  font-size: 16px !important;
+}
+
+/* Hide scrollbars on horizontal pill bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Print styles for Travel Planner */
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-full {
+    width: 100% !important;
+    max-width: none !important;
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+}

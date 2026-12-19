@@ -1,0 +1,322 @@
+import { IMG } from '../images'
+
+export const naples = {
+  slug: 'naples',
+  name: 'Naples',
+  region: 'Campania',
+  coordinates: [40.8518, 14.2681],
+  heroImage: IMG.naples_hero,
+  tagline: 'The electric birthplace of pizza, framed by Mount Vesuvius and ancient Pompeii.',
+  shortDescription:
+    'Passionate, historic, and bursting with flavor, Naples rewards curious travelers with unbeatable street food, soaring castles on the sea, world-class archaeology, and legendary coastal day trips.',
+  categories: ['Food', 'History', 'Coastal', 'Budget Friendly'],
+  highlights: ['Authentic Pizza', 'Pompeii', 'Mount Vesuvius'],
+  bestTimeToVisit: 'April–June & September–October (warm bay breezes, comfortable ruin walks)',
+  recommendedDays: '2–4 Days',
+  airportCode: 'NAP',
+  localTip:
+    'Bring sturdy walking shoes for Naples’ volcanic stone streets and stay alert around crowded transit hubs like Napoli Centrale—Naples is wonderfully welcoming with normal city smarts.',
+  historicalFacts: [
+    'Founded by ancient Greeks as "Neapolis" (New City), Naples has one of Europe’s largest UNESCO-listed historic centers.',
+    'The classic Pizza Margherita was famously popularized in 1889 honoring Queen Margherita, featuring red tomato, white mozzarella, and green basil.',
+    'When Mount Vesuvius erupted in 79 AD, volcanic ash preserved Pompeii and Herculaneum with extraordinary everyday Roman detail.',
+    'Naples’ Metro Line 1 "Art Stations" (such as Toledo Station) are celebrated internationally as an underground contemporary art museum.',
+  ],
+  whyVisit: [
+    'Eat unforgettable wood-fired Neapolitan pizza for €5–€8 at centuries-old pizzerias.',
+    'Walk the remarkably preserved Roman streets of Pompeii beneath smoking Mount Vesuvius.',
+    'Explore the dramatic bayfront castles and vibrant alleys of Spaccanapoli.',
+    'Enjoy one of Italy’s best value-for-money destinations with easy ferries to Capri and Amalfi.',
+  ],
+  dailyBudget: {
+    budget: { accommodation: 38, food: 22, transportation: 6, attractions: 16, activities: 15, shopping: 8, total: 105 },
+    standard: { accommodation: 110, food: 45, transportation: 12, attractions: 28, activities: 38, shopping: 22, total: 255 },
+    luxury: { accommodation: 400, food: 125, transportation: 60, attractions: 45, activities: 130, shopping: 110, total: 870 },
+  },
+  attractions: [
+    {
+      name: 'Pompeii Archaeological Park',
+      category: 'UNESCO Site',
+      location: 'Via Villa dei Misteri, 2 (Circumvesuviana train)',
+      description:
+        'A vast excavated Roman city frozen in time by the 79 AD eruption of Vesuvius, complete with amphitheater, villas, bakeries, and frescoes.',
+      historicalFact:
+        'More than 20,000 residents lived in Pompeii before the eruption; excavations began in 1748 and archaeologists still uncover new frescoed rooms today.',
+      priceLabel: 'Est. €18–€22',
+      priceValue: 18,
+      duration: '3–5 hrs',
+      officialUrl: 'https://pompeiisites.org/en/',
+      image: IMG.pompeii,
+    },
+    {
+      name: 'Mount Vesuvius National Park',
+      category: 'Nature & Volcano',
+      location: 'Ercolano / Torre del Greco',
+      description:
+        'Hike along the dramatic rim of Europe’s most famous active volcano for jaw-dropping views across the entire Bay of Naples.',
+      historicalFact:
+        'Vesuvius is the only active volcano on mainland Europe; its last eruption occurred in 1944 and it is continuously monitored by volcanologists.',
+      priceLabel: 'Est. €10–€12 (advance)',
+      priceValue: 12,
+      duration: '2–3 hrs',
+      officialUrl: 'https://www.parconazionaledelvesuvio.it/en/',
+      image: IMG.vesuvius,
+    },
+    {
+      name: 'Naples National Archaeological Museum (MANN)',
+      category: 'Museum',
+      location: 'Piazza Museo, 19',
+      description:
+        'Houses the world’s richest collection of Roman mosaics, marble sculptures, and artifacts rescued from Pompeii and Herculaneum.',
+      historicalFact:
+        'The monumental Alexander Mosaic discovered in Pompeii’s House of the Faun is crafted from roughly 1.5 million tiny stone tesserae.',
+      priceLabel: 'Est. €20–€22',
+      priceValue: 20,
+      duration: '2–3 hrs',
+      officialUrl: 'https://mann-napoli.it/en/',
+      image: IMG.naples_museum,
+    },
+    {
+      name: "Castel dell'Ovo",
+      category: 'Historic Castle',
+      location: 'Via Eldorado, 3 (Lungomare)',
+      description:
+        'Naples’ oldest seaside fortress jutting into the Tyrrhenian Sea with postcard views toward Vesuvius and the colorful Chiaia promenade.',
+      historicalFact:
+        'Its name ("Egg Castle") comes from a medieval legend that Roman poet Virgil hid a magical egg inside the foundations to protect the city.',
+      priceLabel: 'Free (verify restoration)',
+      priceValue: 0,
+      duration: '1 hr',
+      officialUrl: 'https://www.comune.napoli.it/',
+      image: IMG.castel_ovo,
+    },
+    {
+      name: 'Piazza del Plebiscito',
+      category: 'Landmark Square',
+      location: 'Piazza del Plebiscito',
+      description:
+        'Naples’ sweeping curved ceremonial plaza anchored by the Royal Palace and the neoclassical colonnade of San Francesco di Paola.',
+      historicalFact:
+        'A playful local game challenges visitors to walk blindfolded from the Royal Palace doorway straight between the two equestrian statues.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '30–45 min',
+      officialUrl: 'https://www.visitnaples.eu/en',
+      image: IMG.piazza_plebiscito,
+    },
+    {
+      name: 'Historic Center & Spaccanapoli',
+      category: 'Neighborhood',
+      location: 'Centro Storico',
+      description:
+        'A razor-straight ancient Greek street slicing through vibrant churches, artisan nativity workshops (Via San Gregorio Armeno), and legendary pizzerias.',
+      historicalFact:
+        'Viewed from hillside vantage points, Spaccanapoli literally appears to split the densely packed old city cleanly in two.',
+      priceLabel: 'Free',
+      priceValue: 0,
+      duration: '2–3 hrs',
+      officialUrl: 'https://www.visitnaples.eu/en',
+      image: IMG.naples_hero,
+    },
+  ],
+  restaurants: [
+    {
+      name: "L'Antica Pizzeria da Michele",
+      location: 'Via Cesare Sersale, 1',
+      cuisine: 'Historic Neapolitan Pizza',
+      priceCategory: '€',
+      avgMealPrice: 8,
+      description:
+        'Serving only pure Marinara and Margherita (plus a few classic variants) since 1870—pillowy wood-fired crusts blistered in 90 seconds.',
+      mustTry: 'Margherita Doppia Mozzarella',
+      image: IMG.pizza,
+    },
+    {
+      name: 'Pizzeria Gino e Toto Sorbillo',
+      location: 'Via dei Tribunali, 32',
+      cuisine: 'Neapolitan Pizza',
+      priceCategory: '€',
+      avgMealPrice: 12,
+      description:
+        'Vibrant historic center favorite celebrated for organic flour dough and generous San Marzano tomato toppings.',
+      mustTry: 'Antica Margherita or Pizza Fritta',
+      image: IMG.pizza,
+    },
+    {
+      name: 'Trattoria da Nennella',
+      location: 'Quartieri Spagnoli',
+      cuisine: 'Lively Home-Style Neapolitan',
+      priceCategory: '€',
+      avgMealPrice: 18,
+      description:
+        'Joyful, singing-waiter energy in the heart of the Spanish Quarter serving ultra-hearty comfort bowls at bargain prices.',
+      mustTry: 'Pasta e Patate con Provola',
+      image: IMG.pasta,
+    },
+    {
+      name: 'Pasticceria Attanasio / Pintauro',
+      location: 'Vico Ferrovia, 1-4 / Via Toledo, 275',
+      cuisine: 'Traditional Pastries & Espresso',
+      priceCategory: '€',
+      avgMealPrice: 6,
+      description:
+        'Beloved counter bakeries pulling steaming, shatteringly crisp sfogliatella pastries straight from the oven every few minutes.',
+      mustTry: 'Warm Sfogliatella Riccia & Neapolitan espresso',
+      image: IMG.sfogliatella,
+    },
+  ],
+  localDishes: [
+    { name: 'Neapolitan Pizza Margherita', desc: 'Soft, elastic wood-fired dough with San Marzano tomatoes, fior di latte, and basil.', image: IMG.pizza },
+    { name: 'Sfogliatella', desc: 'Shell-shaped pastry with dozens of crisp flaky layers filled with orange-scented ricotta.', image: IMG.sfogliatella },
+    { name: 'Neapolitan Espresso', desc: 'Short, velvety, intensely roasted espresso often served with a small glass of sparkling water.', image: IMG.espresso },
+    { name: 'Limoncello', desc: 'Bright chilled lemon liqueur crafted from thick-skinned Sorrento and Amalfi Coast lemons.', image: IMG.amalfi_limoncello },
+  ],
+  hotels: [
+    {
+      name: 'Ostello Bello Napoli',
+      tier: 'budget',
+      category: 'Modern Hostel',
+      location: 'Via dei Fiorentini, 10',
+      description:
+        'Bright, stylish hostel near Piazza del Municipio with social rooftop terrace, spotless dorms, and cozy private rooms.',
+      pricePerNight: 'Est. €35–€95',
+      bookingUrl: 'https://ostellobello.com/en/hostels/napoli/',
+      image: IMG.hotel_budget,
+    },
+    {
+      name: 'Napoli Centro Guesthouse / B&B',
+      tier: 'budget',
+      category: 'Historic B&B Guesthouse',
+      location: 'Via Toledo / Centro Storico',
+      description:
+        'Balconied boutique guesthouses near Toledo Metro Art Station offering airy rooms and fresh pastry breakfasts at great prices.',
+      pricePerNight: 'Est. €65–€125',
+      bookingUrl: 'https://www.booking.com/searchresults.html?ss=Via+Toledo+Naples',
+      image: IMG.piazza_plebiscito,
+    },
+    {
+      name: 'Grand Hotel Vesuvio',
+      tier: 'luxury',
+      category: '5-Star Bayfront Icon',
+      location: 'Via Partenope, 45',
+      description:
+        'Historic waterfront legend directly facing Castel dell’Ovo and Mount Vesuvius, featuring a panoramic rooftop terrace and classic suites.',
+      pricePerNight: 'Est. €420–€900+',
+      bookingUrl: 'https://www.vesuvio.it/en/',
+      image: IMG.hotel_luxury,
+    },
+    {
+      name: 'Romeo Napoli',
+      tier: 'luxury',
+      category: '5-Star Contemporary Luxury',
+      location: 'Via Cristoforo Colombo, 45',
+      description:
+        'Sleek design-forward hotel overlooking the port and Vesuvius with a rooftop infinity pool, luxury spa, and panoramic fine dining.',
+      pricePerNight: 'Est. €480–€980+',
+      bookingUrl: 'https://www.theromeocollection.com/romeo-napoli/',
+      image: IMG.castel_ovo,
+    },
+  ],
+  transportation: [
+    { mode: 'Metro & Funiculars', price: '€1.50 single', info: 'ANM Line 1 connects Garibaldi station to Toledo & Museo; 4 historic funiculars climb up to Vomero hill.' },
+    { mode: 'Circumvesuviana Train', price: 'Est. €3.30–€4.60', info: 'Budget commuter train linking Naples directly to Ercolano (Herculaneum), Pompeii Scavi, and Sorrento.' },
+    { mode: 'Ferries (Aliscafi)', price: 'Est. €18–€28', info: 'Fast hydrofoils leave Molo Beverello regularly for Capri, Ischia, Procida, and the Amalfi Coast.' },
+    { mode: 'Buses', price: '€1.50 single', info: 'Alibus shuttle links Naples Airport (NAP) to Central Station and the port in ~20–30 minutes (€5).' },
+    { mode: 'Taxis', price: 'Est. €18–€28 fixed (airport)', info: 'Licensed white taxis publish fixed tariff sheets inside the vehicle for airport and port trips—ask before departing.' },
+    { mode: 'Walking', price: 'Free', info: 'Spaccanapoli, Chiaia, and the Lungomare seafront are best experienced slowly on foot.' },
+  ],
+  activities: [
+    {
+      name: 'Napoli Sotterranea (Underground Tunnels)',
+      category: 'Historical Tour',
+      duration: '1.5–2 hrs',
+      description: 'Descend 40 meters beneath the city into ancient Greek-Roman cisterns, aqueducts, and WWII shelters.',
+      costLabel: 'Est. €12–€15',
+      priceValue: 14,
+      image: IMG.naples_museum,
+    },
+    {
+      name: 'Capri & Blue Grotto Ferry Day Trip',
+      category: 'Boat Trip',
+      duration: 'Full day',
+      description: 'Cruise across the sparkling Bay of Naples to swim, stroll Piazzetta squares, and view dramatic limestone sea stacks.',
+      costLabel: 'Est. €45–€95',
+      priceValue: 65,
+      image: IMG.boat_amalfi,
+    },
+    {
+      name: 'Neapolitan Pizza Making Workshop',
+      category: 'Cooking Class',
+      duration: '2 hrs',
+      description: 'Stretch dough by hand with local pizzaioli and bake your own blistered Margherita in a wood-fired brick oven.',
+      costLabel: 'Est. €45–€75',
+      priceValue: 55,
+      image: IMG.pizza,
+    },
+    {
+      name: 'Mount Vesuvius Crater Guided Hike',
+      category: 'Adventure',
+      duration: '3–4 hrs',
+      description: 'Climb volcanic trails with a local guide and peer directly into the steaming crater overlooking Pompeii and Capri.',
+      costLabel: 'Est. €30–€55',
+      priceValue: 40,
+      image: IMG.vesuvius,
+    },
+  ],
+  souvenirs: [
+    {
+      name: 'Hand-Crafted Nativity Figurines (Presepi)',
+      description: 'Miniature terracotta artisans and whimsical figurines crafted along world-famous Via San Gregorio Armeno.',
+      priceRange: 'Est. €8–€60',
+      whereToBuy: 'Via San Gregorio Armeno',
+      image: IMG.ceramics_italy,
+    },
+    {
+      name: 'Authentic Limoncello',
+      description: 'A bottle of vibrant Campania lemon liqueur made with sun-drenched coastal peels.',
+      priceRange: 'Est. €10–€25',
+      whereToBuy: 'Historic center specialty shops',
+      image: IMG.amalfi_limoncello,
+    },
+    {
+      name: 'Red Coral Lucky Horn (Cornicello)',
+      description: 'Traditional Neapolitan good-luck talisman sold in ceramic, silver, or coral pendants and magnets.',
+      priceRange: 'Est. €5–€45',
+      whereToBuy: 'Spaccanapoli craft stalls',
+      image: IMG.naples_hero,
+    },
+    {
+      name: 'Neapolitan Coffee & Moka Blends',
+      description: 'Bold dark-roast ground espresso beans packaged by iconic local roasters like Kimbo and Caffè Mexico.',
+      priceRange: 'Est. €6–€15',
+      whereToBuy: 'Supermarkets & historic bars',
+      image: IMG.espresso,
+    },
+  ],
+  discounts: [
+    {
+      title: 'Campania Artecard (3-Day Pass)',
+      type: 'Tourist Pass',
+      details: 'Typically bundles free entry to your first 2–3 sites (e.g., Pompeii, MANN, Royal Palace), 50% off subsequent sites, and regional transit options. Verify current tiers on campaniartecard.it.',
+      verify: true,
+    },
+    {
+      title: 'Pompeii & MANN Youth Discounts',
+      type: 'Student / Youth Discount',
+      details: 'EU citizens aged 18–24 typically pay €2 and visitors under 18 enter free with valid ID at Italian state archaeological sites and museums.',
+      verify: true,
+    },
+    {
+      title: 'Domenica al Museo (First Sunday Free)',
+      type: 'Public Offer',
+      details: 'Pompeii, Herculaneum, and MANN participate in free first Sunday admission monthly. Verify timed booking rules during peak months.',
+      verify: true,
+    },
+    {
+      title: 'TIC Regional Transit Savings',
+      type: 'Transit Offer',
+      details: 'Daily integrated UnicoCampania tickets often beat buying separate single metro/funicular rides across Naples.',
+      verify: true,
+    },
+  ],
+}
